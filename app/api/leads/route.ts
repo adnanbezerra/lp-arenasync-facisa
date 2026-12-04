@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 import { saveLead, type LeadAudience, type LeadIntent } from "@/lib/leads";
 
-export const runtime = "nodejs";
-
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function readText(value: unknown, maxLength: number) {

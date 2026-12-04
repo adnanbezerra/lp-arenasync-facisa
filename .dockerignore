@@ -1,0 +1,11 @@
+.git
+.next
+node_modules
+app/generated/prisma
+.env*
+package-lock.json
+*.log
+docs
+.agents
+.codex
+.impeccable
