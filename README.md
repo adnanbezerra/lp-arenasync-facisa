@@ -1,36 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ArenaSync — Landing page
 
-## Getting Started
+Landing page da Fase 2 do projeto de Marketing Digital para o ArenaSync.
 
-First, run the development server:
+## Banco de dados de leads
+
+O formulário envia os dados a `POST /api/leads`. Para salvar leads, configure `DATABASE_URL` em `.env.local` usando a URL de conexão PostgreSQL disponível para o ambiente. O exemplo de formato está em `.env.example`.
+
+Na primeira submissão válida, o backend cria a tabela `marketing_leads` se ela ainda não existir. Cada registro guarda nome, e-mail, WhatsApp, nome da arena quando informado, perfil de interesse, plano selecionado, finalidade e data de consentimento. A conexão e os comandos SQL ficam no servidor.
+
+## Rodar localmente
+
+Depois de configurar `.env.local`:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+O formulário também oferece uma lista CSV em branco para organização da partida. O download é liberado depois que os campos e o consentimento forem enviados e salvos no PostgreSQL.
