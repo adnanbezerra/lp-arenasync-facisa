@@ -6,7 +6,13 @@ Landing page da Fase 2 do projeto de Marketing Digital para o ArenaSync.
 
 O formulário envia os dados a `POST /api/leads`. Para salvar leads, configure `DATABASE_URL` em `.env.local` usando a URL de conexão PostgreSQL disponível para o ambiente. O exemplo de formato está em `.env.example`.
 
-Na primeira submissão válida, o backend cria a tabela `marketing_leads` se ela ainda não existir. Cada registro guarda nome, e-mail, WhatsApp, nome da arena quando informado, perfil de interesse, plano selecionado, finalidade e data de consentimento. A conexão e os comandos SQL ficam no servidor.
+Os leads são persistidos no PostgreSQL por Prisma. Antes de iniciar a aplicação, configure `DATABASE_URL` em `.env.local` usando a URL de conexão disponível para o ambiente; o formato está em `.env.example`. Para criar a tabela em um banco novo, aplique as migrações versionadas:
+
+```bash
+pnpm prisma migrate deploy
+```
+
+Cada registro guarda nome, e-mail, WhatsApp, nome da arena quando informado, perfil de interesse, plano selecionado, finalidade e data de consentimento. O Prisma Client é gerado automaticamente na instalação das dependências.
 
 ## Rodar localmente
 
