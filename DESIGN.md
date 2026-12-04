@@ -68,8 +68,7 @@ rounded:
 spacing:
   tight: "8px"
   compact: "16px"
-  section: "36px"
-  generous: "64px"
+  section-space: "clamp(56px, 5.5vw, 72px)"
 components:
   button-primary:
     backgroundColor: "{colors.action-orange}"
@@ -156,7 +155,7 @@ Sora gives the brand headlines a compact geometric voice. Inter handles navigati
 
 ## Layout
 
-Use a centered 1200px content frame with 64px wide-screen gutters, reducing to 48px around tablet and 36px on phones. The hero pairs its direct headline and action with the interactive schedule above 900px; narrower screens stack the copy and schedule. The match flow becomes four ordered columns on desktop and a vertical sequence on phones. Pricing remains a three-column comparison, stacking as three rows on phones. Sections use open spacing and thin rules rather than a repeated card grid.
+Use a centered 1200px content frame with 64px wide-screen gutters, reducing to 48px around tablet and 36px on phones. The hero pairs its direct headline and action with the interactive schedule above 900px; narrower screens stack the copy and schedule. The match flow becomes four ordered columns on desktop and a vertical sequence on phones. Pricing remains a three-column comparison, stacking as three rows on phones. Major sections share a responsive vertical spacing token from 56px on phones to 72px on wide screens. Content determines each section's total height; no fixed heights are used.
 
 ## Elevation & Depth
 

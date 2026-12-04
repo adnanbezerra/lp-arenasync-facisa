@@ -10,6 +10,7 @@
   --paper: #fff;
   --line: #d3deea;
   --pale-blue: #eaf1fa;
+  --section-space: clamp(56px, 5.5vw, 72px);
   --font-display: var(--font-sora), Arial, sans-serif;
   --font-body: var(--font-inter), Arial, sans-serif;
 }
@@ -48,7 +49,7 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .header-cta { display: inline-flex; align-items: center; gap: 10px; color: var(--blue-deep); }
 .header-cta span { color: #a45b00; font-size: 17px; }
 
-.hero-section { display: grid; grid-template-columns: minmax(0, .9fr) minmax(460px, 1.1fr); column-gap: clamp(42px, 6vw, 84px); align-items: center; padding-top: 70px; }
+.hero-section { display: grid; grid-template-columns: minmax(0, .9fr) minmax(460px, 1.1fr); column-gap: clamp(42px, 6vw, 84px); align-items: center; padding-top: var(--section-space); }
 .hero-copy { max-width: 530px; padding: 0 0 26px; }
 .launch-note { display: inline-block; margin-bottom: 31px; color: var(--blue-deep); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
 .hero-kicker { margin: 0 0 12px; color: var(--blue); font-size: 14px; font-weight: 650; }
@@ -97,7 +98,7 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
 .board-footnote { min-height: 16px; margin: 10px 0 0; color: #5b6d81; font-size: 10px; line-height: 1.5; }
 
 .problem-section { margin-top: 0; background: var(--blue); color: white; }
-.problem-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 78px; align-items: center; padding-top: 76px; padding-bottom: 78px; }
+.problem-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 78px; align-items: center; padding-block: var(--section-space); }
 .problem-heading h2, .section-heading-row h2, .proof-heading h2, .faq-heading h2, .contact-copy h2 { margin: 0; font-size: clamp(34px, 4vw, 49px); font-weight: 650; line-height: 1.1; letter-spacing: -.035em; text-wrap: balance; }
 .problem-heading h2 { color: white; }
 .problem-copy p { max-width: 60ch; color: #f0f5fb; font-size: 14px; line-height: 1.75; }
@@ -105,12 +106,12 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
 .problem-copy p:last-child { margin-bottom: 0; }
 .problem-copy .problem-last-line { margin-top: 22px; color: white; font-weight: 650; }
 
-.solution-section { padding-top: 93px; padding-bottom: 99px; }
+.solution-section { padding-block: var(--section-space); }
 .section-label { margin: 0 0 13px; color: var(--blue); font-size: 11px; font-weight: 750; letter-spacing: .045em; }
 .section-heading-row { display: flex; align-items: end; justify-content: space-between; gap: 48px; }
 .section-heading-row h2 { max-width: 14ch; color: var(--blue-deep); }
 .section-heading-row > p { max-width: 42ch; margin: 0 0 5px; color: var(--muted); font-size: 13px; line-height: 1.7; }
-.play-sequence { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 57px; border-top: 1px solid #9db2cb; }
+.play-sequence { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 42px; border-top: 1px solid #9db2cb; }
 .play-step { min-height: 216px; border-bottom: 1px solid #9db2cb; padding: 19px 23px 24px 0; }
 .play-step + .play-step { border-left: 1px solid var(--line); padding-left: 23px; }
 .step-number { display: block; margin-bottom: 27px; color: #4a6380; font-size: 10px; font-weight: 750; letter-spacing: .055em; }
@@ -119,12 +120,12 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
 .play-step-payment .step-number { color: #995400; }
 
 .proof-section { background: var(--pale-blue); }
-.proof-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 76px; align-items: center; padding-top: 59px; padding-bottom: 62px; }
+.proof-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 76px; align-items: center; padding-block: var(--section-space); }
 .proof-heading h2 { max-width: 10ch; color: var(--blue-deep); font-size: clamp(30px, 3.6vw, 42px); }
 .proof-note { max-width: 59ch; margin: 0; color: #334c68; font-size: 14px; line-height: 1.75; }
 
-.plans-section { padding-top: 94px; padding-bottom: 95px; }
-.plans-heading { align-items: end; margin-bottom: 39px; }
+.plans-section { padding-block: var(--section-space); }
+.plans-heading { align-items: end; margin-bottom: 40px; }
 .plans-heading h2 { max-width: 13ch; }
 .plan-lineup { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #9db2cb; border-bottom: 1px solid #9db2cb; }
 .plan-panel { display: flex; min-height: 346px; flex-direction: column; padding: 23px 25px 23px 0; }
@@ -144,7 +145,7 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
 .button-outline:hover { border-color: var(--blue); background: #eaf1fa; }
 .plan-disclaimer { margin: 14px 0 0; color: #5b718a; font-size: 10px; }
 
-.faq-section { display: grid; grid-template-columns: .78fr 1.22fr; gap: 89px; border-top: 1px solid var(--line); padding-top: 76px; padding-bottom: 85px; }
+.faq-section { display: grid; grid-template-columns: .78fr 1.22fr; gap: 89px; border-top: 1px solid var(--line); padding-block: var(--section-space); }
 .faq-heading h2 { max-width: 11ch; color: var(--blue-deep); font-size: clamp(32px, 3.6vw, 43px); }
 .faq-list { border-top: 1px solid #b9c9dc; }
 .faq-item { border-bottom: 1px solid #b9c9dc; }
@@ -157,7 +158,7 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
 .faq-item > p { max-width: 65ch; margin: -1px 44px 20px 0; color: #536a83; font-size: 12px; line-height: 1.75; }
 
 .contact-section { background: var(--blue-deep); color: white; }
-.contact-layout { display: grid; grid-template-columns: .82fr 1.18fr; gap: 75px; align-items: start; padding-top: 76px; padding-bottom: 80px; }
+.contact-layout { display: grid; grid-template-columns: .82fr 1.18fr; gap: 75px; align-items: start; padding-block: var(--section-space); }
 .contact-copy h2 { max-width: 11ch; color: white; }
 .contact-copy > p { max-width: 39ch; margin: 18px 0 0; color: #e6eef9; font-size: 13px; line-height: 1.7; }
 .lead-panel { background: white; color: var(--ink); padding: 8px; }
@@ -241,10 +242,10 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
   .slot-label { font-size: 10px; }
   .hero-footer { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 19px; padding: 13px 0 16px; }
   .hero-footer span + span::before { margin-right: 7px; }
-  .problem-grid, .proof-layout, .contact-layout { grid-template-columns: 1fr; gap: 23px; padding-top: 55px; padding-bottom: 57px; }
+  .problem-grid, .proof-layout, .contact-layout { grid-template-columns: 1fr; gap: 23px; padding-block: var(--section-space); }
   .problem-heading h2, .section-heading-row h2, .proof-heading h2, .faq-heading h2, .contact-copy h2 { max-width: 14ch; font-size: clamp(32px, 8.6vw, 43px); }
   .problem-copy p { font-size: 13px; }
-  .solution-section { padding-top: 65px; padding-bottom: 68px; }
+  .solution-section { padding-block: var(--section-space); }
   .section-heading-row { display: block; }
   .section-heading-row > p { margin-top: 15px; }
   .play-sequence { grid-template-columns: 1fr; margin-top: 34px; }
@@ -254,18 +255,18 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
   .play-step h3 { max-width: none; }
   .play-step p { max-width: 52ch; }
   .proof-note { font-size: 13px; }
-  .plans-section { padding-top: 67px; padding-bottom: 68px; }
+  .plans-section { padding-block: var(--section-space); }
   .plans-heading { margin-bottom: 27px; }
   .plan-lineup { grid-template-columns: 1fr; }
   .plan-panel { min-height: 0; padding: 20px 17px; }
   .plan-panel + .plan-panel { border-left: 0; border-top: 1px solid var(--line); padding-left: 17px; }
   .plan-panel h3 { margin-top: 12px; }
   .plan-panel ul { margin-bottom: 17px; }
-  .faq-section { grid-template-columns: 1fr; gap: 25px; padding-top: 58px; padding-bottom: 67px; }
+  .faq-section { grid-template-columns: 1fr; gap: 25px; padding-block: var(--section-space); }
   .faq-heading h2 { max-width: 13ch; }
   .faq-item summary { min-height: 61px; font-size: 12px; }
   .faq-item > p { margin-right: 25px; }
-  .contact-layout { gap: 26px; padding-top: 59px; padding-bottom: 60px; }
+  .contact-layout { gap: 26px; }
   .lead-panel { padding: 5px; }
   .lead-form { padding: 16px 12px 11px; }
   .form-grid { grid-template-columns: 1fr; gap: 11px; }
