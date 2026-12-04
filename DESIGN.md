@@ -10,195 +10,203 @@ colors:
   paper-white: "#FFFFFF"
   ink: "#10233E"
   muted-ink: "#50647E"
-  rule-line: "#D9E2ED"
+  rule-line: "#D3DEEA"
   pale-blue: "#EAF1FA"
+  soft-blue: "#E8F0F9"
+  text-blue: "#334C68"
+  blue-secondary-text: "#435A73"
+  blue-muted-text: "#5B6D81"
+  blue-light-text: "#E6EEF9"
+  blue-strong-text: "#173C69"
+  open-slot: "#FFF8ED"
+  open-slot-selected: "#FFF0D8"
+  success-surface: "#EAF3E9"
+  error-surface: "#FFF0EF"
+  error-text: "#8C2118"
 typography:
   display:
     fontFamily: "Sora, Arial, sans-serif"
-    fontSize: "clamp(42px, 5vw, 66px)"
+    fontSize: "clamp(42px, 5.4vw, 65px)"
     fontWeight: 700
-    lineHeight: 1.035
-    letterSpacing: "-0.052em"
+    lineHeight: 1.04
+    letterSpacing: "-0.038em"
+  headline:
+    fontFamily: "Sora, Arial, sans-serif"
+    fontSize: "clamp(32px, 4vw, 49px)"
+    fontWeight: 650
+    lineHeight: 1.1
+    letterSpacing: "-0.035em"
+  title:
+    fontFamily: "Sora, Arial, sans-serif"
+    fontSize: "18px"
+    fontWeight: 650
+    lineHeight: 1.25
   body:
     fontFamily: "Inter, Arial, sans-serif"
-    fontSize: "16px"
+    fontSize: "14px"
     fontWeight: 400
-    lineHeight: 1.55
+    lineHeight: 1.65
+  body-small:
+    fontFamily: "Inter, Arial, sans-serif"
+    fontSize: "12px"
+    fontWeight: 400
+    lineHeight: 1.7
   label:
     fontFamily: "Inter, Arial, sans-serif"
     fontSize: "11px"
-    fontWeight: 800
+    fontWeight: 700
     lineHeight: 1.4
-    letterSpacing: "0.12em"
-  button:
+    letterSpacing: "0.045em"
+  caption:
     fontFamily: "Inter, Arial, sans-serif"
-    fontSize: "14px"
-    fontWeight: 720
-    lineHeight: 1.2
+    fontSize: "10px"
+    fontWeight: 600
+    lineHeight: 1.5
 rounded:
-  xs: "4px"
-  control: "7px"
-  panel: "9px"
-  board: "15px"
-  capsule: "999px"
+  control: "5px"
+  field: "2px"
 spacing:
   tight: "8px"
   compact: "16px"
-  control: "24px"
   section: "36px"
   generous: "64px"
 components:
   button-primary:
     backgroundColor: "{colors.action-orange}"
     textColor: "{colors.button-ink}"
-    typography: "{typography.button}"
+    typography: "{typography.label}"
     rounded: "{rounded.control}"
-    padding: "0 19px"
-    height: "52px"
+    padding: "0 17px"
+    height: "50px"
   button-outline:
-    backgroundColor: "{colors.paper-white}"
+    backgroundColor: "{colors.ice-surface}"
     textColor: "{colors.deep-blue}"
-    typography: "{typography.button}"
+    typography: "{typography.label}"
     rounded: "{rounded.control}"
-    padding: "0 19px"
-    height: "52px"
+    padding: "0 17px"
+    height: "43px"
   text-field:
     backgroundColor: "{colors.paper-white}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.xs}"
-    padding: "0 11px"
-    height: "45px"
+    rounded: "{rounded.field}"
+    padding: "0 10px"
+    height: "43px"
   schedule-board:
     backgroundColor: "{colors.paper-white}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.board}"
-    padding: "22px 24px 16px"
-  simulation-chip:
-    backgroundColor: "{colors.pale-blue}"
-    textColor: "{colors.deep-blue}"
-    rounded: "{rounded.capsule}"
-    padding: "4px 8px"
+    padding: "22px 23px 15px"
 ---
 
 # Design System: ArenaSync
 
 ## Overview
 
-**Creative North Star: "The Court-Side Control Board"**
+**Creative North Star: "A semana da pelada"**
 
-The interface takes its order from the court schedule: availability, attendance, payments, and team balance are clear states in one working view. The visual system pairs practical operational detail with the energy of amateur sport, using the Phase 1 brand guide as its fixed identity.
+ArenaSync's visual language follows the organizer's week: the group message, the attendance list, the payment, and the court time. The landing page uses those familiar tasks as its structure. The interactive schedule is the main demonstration; the rest of the page stays direct and gives each part room to speak.
 
-The schedule board leads this landing page, while blue bands carry the larger story and orange calls attention to actions and open slots. Illustrative bookings stay labeled as simulations; the system does not present the marketing surface as a live booking product.
+The brand remains rooted in ice white, sports blue, energetic orange, Sora, and Inter. Blue carries identity and narrative sections. Orange marks a useful action or an open time. Timetable entries and the ordered match flow carry the specific product story without dressing it as a finished service.
 
 **Key Characteristics:**
-- Ice-white field, institutional blue, and a scarce orange action color.
-- Geometric Sora display type with legible Inter interface text.
-- Timetable rows, explicit status labels, and direct calls to action.
-- Clear treatment of proposed features and illustrative data.
+- The weekly court schedule leads the first viewport.
+- Sections follow the organizer's path from invitation to game.
+- Pricing tiers share one comparison field instead of separate card shells.
+- Product status is stated once where it matters; sample schedule data stays labeled.
 
 ## Colors
 
-The Phase 1 guide fixes a 60-30-10 balance: a light field anchors the page, sports blue carries identity, and energetic orange is reserved for action.
+The Phase 1 guide fixes a 60–30–10 balance: ice white holds the page, sports blue carries identity, and orange highlights actions and open slots.
 
 ### Primary
-- **Sports Blue**: The institutional color for brand marks, headings, links, and prominent narrative sections.
-- **Deep Blue**: Anchors strong headings and the closing contact surface.
+- **Sports Blue**: Navigation, links, selected days, and the large section about the organizer's problem.
+- **Deep Blue**: Headlines and the final contact section.
 
 ### Secondary
-- **Energetic Orange**: Keep this accent scarce. It identifies the main CTA, open timetable slots, and important selected states.
+- **Energetic Orange**: Main CTA and open schedule slots; keep it scarce.
 
 ### Neutral
-- **Ice Surface**: Main page field and breathing space.
-- **Paper White**: Raised content surfaces such as the schedule board, form, and plan panels.
-- **Ink**: Primary body text and interface text.
-- **Button Ink**: Button label color paired with the orange action surface.
-- **Muted Ink**: Supporting copy and quiet instructions.
-- **Rule Line**: Separators and quiet structural borders.
-- **Pale Blue**: Subtle selected or status surfaces behind blue text.
+- **Ice Surface**: Main page background.
+- **Paper White**: Schedule and lead form surfaces.
+- **Ink**: Main text.
+- **Muted Ink**: Supporting copy.
+- **Rule Line**: Section, schedule, form, and comparison dividers.
+- **Pale Blue / Soft Blue**: Selected and featured surfaces.
+- **Status surfaces**: Open slots, form success, and form error use distinct pale fills.
 
-**The Action Rarity Rule.** Orange marks an action or an open slot; it does not become a second page background.
+**The Action Rarity Rule.** Orange marks an action or an open time; it does not become a general surface color.
 
 ## Typography
 
 **Display Font:** Sora (with Arial, sans-serif fallback)  
 **Body Font:** Inter (with Arial, sans-serif fallback)  
-**Label/Mono Font:** Inter; no separate mono face is used.
+**Label Font:** Inter.
 
-**Character:** Sora gives headlines a compact, geometric voice. Inter keeps navigation, forms, status, and supporting copy familiar on mobile screens.
+Sora gives the brand headlines a compact geometric voice. Inter handles navigation, data, supporting copy, and controls for familiar phone use.
 
 ### Hierarchy
-- **Display** (700, `clamp(42px, 5vw, 66px)`, 1.035 line height): The hero headline; compact tracking keeps its short direct statement together.
-- **Headline** (650, `clamp(34px, 4vw, 50px)`, 1.1 line height): Section headings. The FAQ and contact variants use slightly narrower maximum measures.
-- **Title** (650–700, 18–27px, 1.1–1.35 line height): Feature, schedule, and plan headings.
-- **Body** (400, 13–17px, 1.55–1.75 line height): Explanations, descriptions, and FAQ answers; keep measures readable and typically under 65ch.
-- **Label** (700–800, 10–14px, up to 0.12em tracking): Navigation, status, and one section marker per area; uppercase tracking is reserved for short utility labels.
+- **Display** (700, `clamp(42px, 5.4vw, 65px)`, 1.04): Hero headline.
+- **Headline** (650, `clamp(32px, 4vw, 49px)`, 1.1): Section headlines.
+- **Title** (650, 18px, 1.25): Schedule, sequence, plan, and FAQ titles.
+- **Body** (400, 14px, 1.65): Primary supporting copy; keep measures near 65ch.
+- **Body small** (400, 12px, 1.7): Schedule details, tier descriptions, and FAQ answers.
+- **Label** (700, 11px, 0.045em): One short narrative kicker, navigation, and utility labels.
+- **Caption** (600, 10px, 1.5): Compact status and schedule notes.
 
-**The Two-Face Rule.** Use Sora for hierarchy and Inter for every task the visitor must scan, enter, or operate.
+**The Two-Face Rule.** Use Sora for hierarchy and Inter for reading, scanning, and controls.
 
 ## Layout
 
-Desktop content uses a centered container capped at 1200px. At wide screens the opening pairs a direct text column with the court timetable; at tablet widths it stacks the demo below the message, and at phone widths every section becomes one column. The timetable keeps its day selector and status legible; it does not turn into a live booking calendar.
-
-Observed page breakpoints are 1500px, 1020px, 900px, 760px, and 380px, with the 900px range changing the hero to a single column. Main gutters step from 64px on wide screens to 48px, 36px, then 28px on narrow screens. Large sections use generous vertical pauses; connected feature steps tighten into a linear sequence on phones.
+Use a centered 1200px content frame with 64px wide-screen gutters, reducing to 48px around tablet and 36px on phones. The hero pairs its direct headline and action with the interactive schedule above 900px; narrower screens stack the copy and schedule. The match flow becomes four ordered columns on desktop and a vertical sequence on phones. Pricing remains a three-column comparison, stacking as three rows on phones. Sections use open spacing and thin rules rather than a repeated card grid.
 
 ## Elevation & Depth
 
-Depth stays restrained and mostly comes from flat color fields, clear borders, and spacing. A soft offset shadow lifts the schedule board and lead form above the ice field. The featured plan uses a lighter shadow for emphasis. Do not add decorative glow or shadow to every panel.
+The schedule is the only lifted surface, separated from the ice field by a quiet offset shadow. The form and plans rely on tonal contrast and rules. Interaction states use color and borders rather than floating effects.
 
 ### Shadow Vocabulary
-- **Schedule Board** (`0 20px 54px -38px rgba(22, 65, 121, .48), 0 2px 8px rgba(22, 65, 121, .05)`): Separates the opening product preview from the page field.
-- **Lead Panel** (`0 18px 45px -32px rgba(0,0,0,.55)`): Lifts the final contact form against the deep-blue close.
-- **Featured Plan** (`0 17px 32px -28px rgba(57,80,105,.7)`): Supports the Pro plan's border and slight vertical offset.
+- **Schedule** (`0 18px 40px -34px rgba(16, 63, 137, .45)`): Lift the illustrative court schedule in the opening.
 
-**The One-Lift Rule.** Elevation belongs to the schedule, contact form, and featured plan only; use borders and tonal surfaces elsewhere.
+**The One-Lift Rule.** Use elevation only for the signature schedule preview.
 
 ## Shapes
 
-Controls use small, square-leaning corners; the schedule board is the one larger rounded surface. Badges may use a capsule silhouette because they carry short status labels. The page has no ornamental curves, glass panels, or decorative gradients.
+The page favors square-leaning geometry. Buttons use a 5px radius, input fields use 2px, and larger content areas remain square. Fine blue-gray rules and the straight edges of a schedule sheet organize information.
 
 ## Components
 
 ### Buttons
-- **Shape:** Compact corners (`7px`); CTA height is at least `52px` on desktop and `48px` on mobile.
-- **Primary:** Orange fill with dark ink text, Inter semibold, and a right-aligned action cue.
-- **Hover / Focus:** Hover lifts the button slightly. Keyboard focus uses a visible orange outline with offset.
-- **Secondary:** White surface, deep-blue text, quiet blue border. Text links remain unboxed and underlined on focus.
-
-### Chips
-- **Style:** Small text with a light blue or pale status surface, dark-blue text, and minimal borders.
-- **State:** The timetable's simulation marker explains illustrative data; selected day and open slot states use a stronger fill and clear text.
+- **Shape:** Compact corners (5px).
+- **Primary:** Orange fill, dark text, 50px minimum height, and direct action label.
+- **Hover / Focus:** Small lift on hover; clear orange keyboard outline.
+- **Secondary:** Transparent surface with a blue rule and text.
 
 ### Cards / Containers
-- **Corner Style:** Plan panels use a modest radius; the schedule board uses the largest radius.
-- **Background:** White against the ice page; pale-blue and orange-tinted surfaces distinguish simulated states.
-- **Shadow Strategy:** Schedule and lead surfaces use restrained offset shadows. Other panels rely on border and spacing.
-- **Border:** Thin cool-blue rules organize data; the featured Pro panel uses the action-color border.
-- **Internal Padding:** Compact controls sit around `8–16px`; the schedule board uses `22–24px` at desktop and tighter padding on phones.
+- **Schedule:** White, square-edged, thin blue-gray border; this is the only lifted surface.
+- **Plans:** Three columns share one comparison field; the proposed Pro tier uses a pale-blue fill.
+- **Lead form:** White on the deep-blue closing area; no additional shadow.
 
 ### Inputs / Fields
-- **Style:** White fields with a fine cool-blue stroke and compact corners; labels remain outside the input.
-- **Focus:** Use a strong visible outline and offset. Keep browser-native validation and required state.
-- **Error / Disabled:** Errors use a pale red surface and dark red text; a submitting CTA is disabled and explicitly says it is sending.
+- **Style:** White fill, fine blue-gray stroke, square-leaning corners, labels outside fields.
+- **Focus:** Visible orange outline with offset.
+- **Error / Disabled:** Explicit red error state; submitting action says it is sending and becomes disabled.
 
 ### Navigation
-- **Style:** Simple brand lockup and text links across the top; the CTA is a direct text action with an orange arrow.
-- **Hover / Focus:** Links darken to the institutional blue; keyboard focus remains visible.
-- **Mobile:** The full text navigation gives way to the brand and one direct CTA.
 
-### Court Schedule Preview
-The signature component is a selectable weekly schedule. Day buttons update the example slots in place; open and reserved states are named in text and color. Every data point is marked as a simulation, and selecting an open slot never claims to make a reservation.
+Text links share the top row with the mark and a direct contact action. At phone width, links collapse while the brand and contact action remain.
+
+### Court Schedule
+
+The selectable week and open or occupied time rows are illustrative. A single example label applies to the board; selecting an open time never creates a reservation.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** preserve the Phase 1 palette balance and Sora/Inter pairing.
-- **Do** make schedule states explicit in text as well as color.
-- **Do** keep primary actions connected to the relevant form or page section.
-- **Do** retain keyboard focus and reduced-motion support.
-- **Do** label example bookings and unverified product evidence.
+- Preserve the Phase 1 palette and Sora/Inter pairing.
+- Use orange for actions and open schedule states.
+- Keep the week-of-game sequence when explaining the planned flow.
+- Keep keyboard focus, mobile layouts, and reduced-motion support.
+- State clearly when features and schedule entries are examples or planned.
 
 ### Don't:
-- **Don't** introduce unapproved colors or replace the light, blue, and orange brand system.
-- **Don't** style proposed ArenaSync capabilities as currently available product features.
-- **Don't** present sample availability as a real reservation or customer result.
-- **Don't** add gradients, glow, glass, or a separate typeface without an approved brand change.
+- Present planned capabilities, prices, results, or customer evidence as confirmed.
+- Rebuild the page as a grid of repeated icon-and-copy cards.
+- Add gradients, glass effects, or decorative textures unrelated to a court or schedule.

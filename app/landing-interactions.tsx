@@ -5,37 +5,37 @@ import { useEffect, useState, type FormEvent } from "react";
 const sampleSchedule: Record<string, { time: string; state: "open" | "booked"; label: string }[]> = {
   Seg: [
     { time: "18h", state: "open", label: "Horário livre" },
-    { time: "19h", state: "booked", label: "Jogo confirmado — simulação" },
+    { time: "19h", state: "booked", label: "Jogo da turma" },
     { time: "20h", state: "open", label: "Horário livre" },
   ],
   Ter: [
-    { time: "18h", state: "booked", label: "Reserva — simulação" },
+    { time: "18h", state: "booked", label: "Reserva da quadra" },
     { time: "19h", state: "open", label: "Horário livre" },
-    { time: "20h", state: "booked", label: "Jogo confirmado — simulação" },
+    { time: "20h", state: "booked", label: "Jogo da turma" },
   ],
   Qua: [
     { time: "18h", state: "open", label: "Horário livre" },
     { time: "19h", state: "open", label: "Horário livre" },
-    { time: "20h", state: "booked", label: "Jogo confirmado — simulação" },
+    { time: "20h", state: "booked", label: "Jogo da turma" },
   ],
   Qui: [
-    { time: "18h", state: "booked", label: "Reserva — simulação" },
+    { time: "18h", state: "booked", label: "Reserva da quadra" },
     { time: "19h", state: "open", label: "Horário livre" },
     { time: "20h", state: "open", label: "Horário livre" },
   ],
   Sex: [
     { time: "18h", state: "open", label: "Horário livre" },
-    { time: "19h", state: "booked", label: "Jogo confirmado — simulação" },
-    { time: "20h", state: "booked", label: "Reserva — simulação" },
+    { time: "19h", state: "booked", label: "Jogo da turma" },
+    { time: "20h", state: "booked", label: "Reserva da quadra" },
   ],
   Sáb: [
-    { time: "9h", state: "booked", label: "Jogo confirmado — simulação" },
+    { time: "9h", state: "booked", label: "Jogo da turma" },
     { time: "10h", state: "open", label: "Horário livre" },
     { time: "11h", state: "open", label: "Horário livre" },
   ],
   Dom: [
     { time: "9h", state: "open", label: "Horário livre" },
-    { time: "10h", state: "booked", label: "Reserva — simulação" },
+    { time: "10h", state: "booked", label: "Reserva da quadra" },
     { time: "11h", state: "open", label: "Horário livre" },
   ],
 };
@@ -50,9 +50,9 @@ export function SchedulePreview() {
     <div className="schedule-board">
       <div className="board-topline">
         <div><span className="board-dot" /><span>AGENDA DA QUADRA</span></div>
-        <span className="simulation-badge">Simulação</span>
+        <span className="simulation-badge">Exemplo</span>
       </div>
-      <div className="board-title-row"><div><p>Quadra 01</p><h2>Escolha o dia do jogo</h2></div><span className="board-calendar" aria-hidden="true">⌑</span></div>
+      <div className="board-title-row"><div><p>Society 01</p><h2>Escolha o dia do jogo</h2></div></div>
       <div aria-label="Selecionar dia" className="weekday-list" role="group">
         {weekdays.map((day) => (
           <button
@@ -79,15 +79,15 @@ export function SchedulePreview() {
               type="button"
             >
               <span className="slot-time">{slot.time}</span>
-              <span className="slot-label">{selected ? "Selecionado — simulação" : slot.label}</span>
+              <span className="slot-label">{selected ? "Horário selecionado" : slot.label}</span>
               <span aria-hidden="true" className="slot-marker">{selected ? "✓" : open ? "+" : "·"}</span>
             </button>
           );
         })}
       </div>
-      <div className="board-legend"><span><i className="legend-open" />Livre na simulação</span><span><i className="legend-booked" />Ocupado na simulação</span></div>
+      <div className="board-legend"><span><i className="legend-open" />Livre</span><span><i className="legend-booked" />Ocupado</span></div>
       <p aria-live="polite" className="board-footnote">
-        {selectedTime ? `${selectedDay}, ${selectedTime}: horário ilustrativo selecionado. Nenhuma reserva foi feita.` : "Selecione um horário livre para ver o estado da simulação."}
+        {selectedTime ? `${selectedDay}, ${selectedTime}: selecionado nesta demonstração. Nenhuma reserva foi feita.` : "Escolha um horário livre para ver a demonstração."}
       </p>
     </div>
   );
@@ -158,21 +158,21 @@ export function LeadCaptureForm() {
       form.reset();
       setStatus({
         kind: "success",
-        message: intent === "guide" ? "Tudo certo. Baixe sua lista de organização abaixo." : "Interesse registrado. Esta página não cria conta nem inicia uma cobrança.",
+        message: intent === "guide" ? "Pronto. Sua lista está disponível abaixo." : "Pronto. Recebemos seu interesse. Não há cadastro de conta nem cobrança agora.",
       });
       if (intent === "guide") {
         setAudience("organizer");
       }
     } catch {
-      setStatus({ kind: "error", message: "Sem conexão com o serviço de cadastro. Confira sua internet e tente novamente." });
+      setStatus({ kind: "error", message: "O cadastro não concluiu. Confira sua conexão e tente de novo." });
     }
   }
 
   return (
     <div className="lead-panel">
       <div className="lead-tabs" role="group" aria-label="Escolha o que deseja fazer">
-        <button aria-pressed={intent === "interest"} className={intent === "interest" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("interest"); setStatus({ kind: "idle", message: "" }); }} type="button">Quero conhecer</button>
-        <button aria-pressed={intent === "guide"} className={intent === "guide" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("guide"); setStatus({ kind: "idle", message: "" }); }} type="button">Baixar lista grátis</button>
+        <button aria-pressed={intent === "interest"} className={intent === "interest" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("interest"); setStatus({ kind: "idle", message: "" }); }} type="button">Receber novidades</button>
+        <button aria-pressed={intent === "guide"} className={intent === "guide" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("guide"); setStatus({ kind: "idle", message: "" }); }} type="button">Baixar lista</button>
       </div>
       <form className="lead-form" onSubmit={handleSubmit}>
         <fieldset className="audience-fieldset">
@@ -188,13 +188,13 @@ export function LeadCaptureForm() {
         </fieldset>
         <div className="form-grid">
           <label className="form-field form-field-wide" htmlFor="lead-name">Seu nome
-            <input autoComplete="name" id="lead-name" maxLength={120} name="name" placeholder="Como podemos chamar você?" required />
+            <input autoComplete="name" id="lead-name" maxLength={120} name="name" placeholder="Seu nome" required />
           </label>
           <label className="form-field" htmlFor="lead-email">E-mail
             <input autoComplete="email" id="lead-email" maxLength={254} name="email" placeholder="voce@email.com" required type="email" />
           </label>
           <label className="form-field" htmlFor="lead-phone">WhatsApp
-            <input autoComplete="tel" id="lead-phone" maxLength={32} name="phone" placeholder="(00) 00000-0000" required type="tel" />
+            <input autoComplete="tel" id="lead-phone" maxLength={32} name="phone" placeholder="DDD + número" required type="tel" />
           </label>
           {audience === "arena" && (
             <label className="form-field form-field-wide" htmlFor="lead-company">Nome da quadra ou arena
@@ -205,7 +205,7 @@ export function LeadCaptureForm() {
         {selectedPlan && <p className="selected-plan-note">Seu interesse: <strong>{selectedPlan === "starter" ? "Essencial" : selectedPlan === "pro" ? "Pro" : "Arena+"}</strong>. Ainda sem contratação.</p>}
         <label className="consent-field">
           <input name="consent" required type="checkbox" />
-          <span>Autorizo o uso destes dados para registrar este pedido e receber retorno sobre o ArenaSync.</span>
+          <span>Autorizo o uso dos meus dados para registrar este pedido e receber novidades do ArenaSync.</span>
         </label>
         <button className="button button-primary form-submit" disabled={status.kind === "pending"} type="submit">
           {status.kind === "pending" ? "Enviando…" : intent === "guide" ? "Enviar e baixar a lista" : "Registrar meu interesse"}<span aria-hidden="true">↗</span>

@@ -1,87 +1,37 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T16:54:39Z",
+  "generatedAt": "2026-12-04T18:38:25Z",
   "title": "Design System: ArenaSync",
   "extensions": {
     "colorMeta": {
-      "sports-blue": {
-        "role": "primary",
-        "displayName": "Sports Blue",
-        "canonical": "#165DCC",
-        "tonalRamp": ["oklch(15% 0.185 259.9)", "oklch(25% 0.185 259.9)", "oklch(35% 0.185 259.9)", "oklch(45% 0.185 259.9)", "oklch(55% 0.185 259.9)", "oklch(65% 0.185 259.9)", "oklch(75% 0.185 259.9)", "oklch(95% 0.185 259.9)"]
-      },
-      "deep-blue": {
-        "role": "primary",
-        "displayName": "Deep Blue",
-        "canonical": "#103F89",
-        "tonalRamp": ["oklch(15% 0.133 259.7)", "oklch(25% 0.133 259.7)", "oklch(35% 0.133 259.7)", "oklch(45% 0.133 259.7)", "oklch(55% 0.133 259.7)", "oklch(65% 0.133 259.7)", "oklch(75% 0.133 259.7)", "oklch(95% 0.133 259.7)"]
-      },
-      "action-orange": {
-        "role": "secondary",
-        "displayName": "Energetic Orange",
-        "canonical": "#FF8A00",
-        "tonalRamp": ["oklch(15% 0.180 57.4)", "oklch(25% 0.180 57.4)", "oklch(35% 0.180 57.4)", "oklch(45% 0.180 57.4)", "oklch(55% 0.180 57.4)", "oklch(65% 0.180 57.4)", "oklch(75% 0.180 57.4)", "oklch(95% 0.180 57.4)"]
-      },
-      "button-ink": {
-        "role": "neutral",
-        "displayName": "Button Ink",
-        "canonical": "#192A3D",
-        "tonalRamp": ["oklch(15% 0.042 252.1)", "oklch(25% 0.042 252.1)", "oklch(35% 0.042 252.1)", "oklch(45% 0.042 252.1)", "oklch(55% 0.042 252.1)", "oklch(65% 0.042 252.1)", "oklch(75% 0.042 252.1)", "oklch(95% 0.042 252.1)"]
-      },
-      "ice-surface": {
-        "role": "neutral",
-        "displayName": "Ice Surface",
-        "canonical": "#F4F7FA",
-        "tonalRamp": ["oklch(15% 0.005 247.9)", "oklch(25% 0.005 247.9)", "oklch(35% 0.005 247.9)", "oklch(45% 0.005 247.9)", "oklch(55% 0.005 247.9)", "oklch(65% 0.005 247.9)", "oklch(75% 0.005 247.9)", "oklch(95% 0.005 247.9)"]
-      },
-      "paper-white": {
-        "role": "neutral",
-        "displayName": "Paper White",
-        "canonical": "#FFFFFF",
-        "tonalRamp": ["oklch(15% 0.000 89.9)", "oklch(25% 0.000 89.9)", "oklch(35% 0.000 89.9)", "oklch(45% 0.000 89.9)", "oklch(55% 0.000 89.9)", "oklch(65% 0.000 89.9)", "oklch(75% 0.000 89.9)", "oklch(95% 0.000 89.9)"]
-      },
-      "ink": {
-        "role": "neutral",
-        "displayName": "Ink",
-        "canonical": "#10233E",
-        "tonalRamp": ["oklch(15% 0.057 257.4)", "oklch(25% 0.057 257.4)", "oklch(35% 0.057 257.4)", "oklch(45% 0.057 257.4)", "oklch(55% 0.057 257.4)", "oklch(65% 0.057 257.4)", "oklch(75% 0.057 257.4)", "oklch(95% 0.057 257.4)"]
-      },
-      "muted-ink": {
-        "role": "neutral",
-        "displayName": "Muted Ink",
-        "canonical": "#50647E",
-        "tonalRamp": ["oklch(15% 0.048 255.2)", "oklch(25% 0.048 255.2)", "oklch(35% 0.048 255.2)", "oklch(45% 0.048 255.2)", "oklch(55% 0.048 255.2)", "oklch(65% 0.048 255.2)", "oklch(75% 0.048 255.2)", "oklch(95% 0.048 255.2)"]
-      },
-      "rule-line": {
-        "role": "neutral",
-        "displayName": "Rule Line",
-        "canonical": "#D9E2ED",
-        "tonalRamp": ["oklch(15% 0.018 253.3)", "oklch(25% 0.018 253.3)", "oklch(35% 0.018 253.3)", "oklch(45% 0.018 253.3)", "oklch(55% 0.018 253.3)", "oklch(65% 0.018 253.3)", "oklch(75% 0.018 253.3)", "oklch(95% 0.018 253.3)"]
-      },
-      "pale-blue": {
-        "role": "neutral",
-        "displayName": "Pale Blue",
-        "canonical": "#EAF1FA",
-        "tonalRamp": ["oklch(15% 0.014 254.6)", "oklch(25% 0.014 254.6)", "oklch(35% 0.014 254.6)", "oklch(45% 0.014 254.6)", "oklch(55% 0.014 254.6)", "oklch(65% 0.014 254.6)", "oklch(75% 0.014 254.6)", "oklch(95% 0.014 254.6)"]
-      }
+      "sports-blue": { "role": "primary", "displayName": "Sports Blue", "canonical": "#165DCC", "tonalRamp": ["oklch(15% 0.185 259.9)", "oklch(25% 0.185 259.9)", "oklch(35% 0.185 259.9)", "oklch(45% 0.185 259.9)", "oklch(55% 0.185 259.9)", "oklch(65% 0.185 259.9)", "oklch(75% 0.185 259.9)", "oklch(95% 0.185 259.9)"] },
+      "deep-blue": { "role": "primary", "displayName": "Deep Blue", "canonical": "#103F89", "tonalRamp": ["oklch(15% 0.133 259.7)", "oklch(25% 0.133 259.7)", "oklch(35% 0.133 259.7)", "oklch(45% 0.133 259.7)", "oklch(55% 0.133 259.7)", "oklch(65% 0.133 259.7)", "oklch(75% 0.133 259.7)", "oklch(95% 0.133 259.7)"] },
+      "action-orange": { "role": "secondary", "displayName": "Energetic Orange", "canonical": "#FF8A00", "tonalRamp": ["oklch(15% 0.180 57.4)", "oklch(25% 0.180 57.4)", "oklch(35% 0.180 57.4)", "oklch(45% 0.180 57.4)", "oklch(55% 0.180 57.4)", "oklch(65% 0.180 57.4)", "oklch(75% 0.180 57.4)", "oklch(95% 0.180 57.4)"] },
+      "button-ink": { "role": "neutral", "displayName": "Button Ink", "canonical": "#192A3D", "tonalRamp": ["oklch(15% 0.042 252.1)", "oklch(25% 0.042 252.1)", "oklch(35% 0.042 252.1)", "oklch(45% 0.042 252.1)", "oklch(55% 0.042 252.1)", "oklch(65% 0.042 252.1)", "oklch(75% 0.042 252.1)", "oklch(95% 0.042 252.1)"] },
+      "ice-surface": { "role": "neutral", "displayName": "Ice Surface", "canonical": "#F4F7FA", "tonalRamp": ["oklch(15% 0.005 247.9)", "oklch(25% 0.005 247.9)", "oklch(35% 0.005 247.9)", "oklch(45% 0.005 247.9)", "oklch(55% 0.005 247.9)", "oklch(65% 0.005 247.9)", "oklch(75% 0.005 247.9)", "oklch(95% 0.005 247.9)"] },
+      "paper-white": { "role": "neutral", "displayName": "Paper White", "canonical": "#FFFFFF", "tonalRamp": ["oklch(15% 0 89.9)", "oklch(25% 0 89.9)", "oklch(35% 0 89.9)", "oklch(45% 0 89.9)", "oklch(55% 0 89.9)", "oklch(65% 0 89.9)", "oklch(75% 0 89.9)", "oklch(95% 0 89.9)"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#10233E", "tonalRamp": ["oklch(15% 0.057 257.4)", "oklch(25% 0.057 257.4)", "oklch(35% 0.057 257.4)", "oklch(45% 0.057 257.4)", "oklch(55% 0.057 257.4)", "oklch(65% 0.057 257.4)", "oklch(75% 0.057 257.4)", "oklch(95% 0.057 257.4)"] },
+      "muted-ink": { "role": "neutral", "displayName": "Muted Ink", "canonical": "#50647E", "tonalRamp": ["oklch(15% 0.048 255.2)", "oklch(25% 0.048 255.2)", "oklch(35% 0.048 255.2)", "oklch(45% 0.048 255.2)", "oklch(55% 0.048 255.2)", "oklch(65% 0.048 255.2)", "oklch(75% 0.048 255.2)", "oklch(95% 0.048 255.2)"] },
+      "rule-line": { "role": "neutral", "displayName": "Rule Line", "canonical": "#D3DEEA", "tonalRamp": ["oklch(15% 0.018 253.3)", "oklch(25% 0.018 253.3)", "oklch(35% 0.018 253.3)", "oklch(45% 0.018 253.3)", "oklch(55% 0.018 253.3)", "oklch(65% 0.018 253.3)", "oklch(75% 0.018 253.3)", "oklch(95% 0.018 253.3)"] },
+      "pale-blue": { "role": "neutral", "displayName": "Pale Blue", "canonical": "#EAF1FA", "tonalRamp": ["oklch(15% 0.014 254.6)", "oklch(25% 0.014 254.6)", "oklch(35% 0.014 254.6)", "oklch(45% 0.014 254.6)", "oklch(55% 0.014 254.6)", "oklch(65% 0.014 254.6)", "oklch(75% 0.014 254.6)", "oklch(95% 0.014 254.6)"] }
     },
     "typographyMeta": {
-      "display": { "displayName": "Sora Display", "purpose": "Hero and section headings." },
-      "body": { "displayName": "Inter Body", "purpose": "Paragraphs, explanations, and answers." },
-      "label": { "displayName": "Inter Utility Label", "purpose": "Short navigation, status, and section labels." },
-      "button": { "displayName": "Inter Button", "purpose": "Primary and secondary actions." }
+      "display": { "displayName": "Sora Display", "purpose": "Hero headlines." },
+      "headline": { "displayName": "Sora Headline", "purpose": "Section headlines." },
+      "title": { "displayName": "Sora Title", "purpose": "Schedule, sequence, plan, and FAQ titles." },
+      "body": { "displayName": "Inter Body", "purpose": "Primary supporting copy." },
+      "body-small": { "displayName": "Inter Small Body", "purpose": "Schedule details and FAQ answers." },
+      "label": { "displayName": "Inter Label", "purpose": "Navigation and short utility labels." },
+      "caption": { "displayName": "Inter Caption", "purpose": "Compact schedule and status notes." }
     },
     "shadows": [
-      { "name": "schedule-board", "value": "0 20px 54px -38px rgba(22, 65, 121, .48), 0 2px 8px rgba(22, 65, 121, .05)", "purpose": "Lift the opening schedule board from the page field." },
-      { "name": "lead-panel", "value": "0 18px 45px -32px rgba(0,0,0,.55)", "purpose": "Separate the lead form from the dark closing section." },
-      { "name": "featured-plan", "value": "0 17px 32px -28px rgba(57,80,105,.7)", "purpose": "Add restrained emphasis to the proposed Pro tier." }
+      { "name": "schedule", "value": "0 18px 40px -34px rgba(16, 63, 137, .45)", "purpose": "Lift the illustrative weekly schedule from the page field." }
     ],
     "motion": [
-      { "name": "control-state", "value": "180ms ease", "purpose": "Color, border, and selection state changes for buttons and timetable rows." },
+      { "name": "control-state", "value": "160ms ease", "purpose": "Communicate button, day, and schedule selection states." },
       { "name": "reduced-motion", "value": "0.01ms", "purpose": "Honor prefers-reduced-motion for transitions and scrolling." }
     ],
     "breakpoints": [
-      { "name": "wide", "value": "1500px" },
       { "name": "tablet", "value": "1020px" },
       { "name": "hero-stack", "value": "900px" },
       { "name": "mobile", "value": "760px" },
@@ -93,83 +43,74 @@
       "name": "Primary CTA",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The main conversion action, reserved for a clear next step.",
-      "html": "<button class=\"ds-btn-primary\" type=\"button\">Conhecer o ArenaSync <span aria-hidden=\"true\">↗</span></button>",
-      "css": ".ds-btn-primary { display: inline-flex; min-height: 52px; align-items: center; justify-content: space-between; gap: 20px; border: 1px solid transparent; border-radius: 7px; padding: 0 19px; background: var(--orange); color: #192a3d; font: 720 14px/1.2 var(--font-body); cursor: pointer; transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease; } .ds-btn-primary:hover { background: #f27d00; transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; } .ds-btn-primary:active { transform: translateY(0); }"
+      "description": "The main next action, in orange with direct copy.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Quero conhecer <span aria-hidden=\"true\">↗</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 18px; border: 1px solid transparent; border-radius: 5px; padding: 0 17px; background: #FF8A00; color: #192A3D; font: 700 13px/1.4 Inter, Arial, sans-serif; cursor: pointer; transition: background-color 160ms ease, transform 160ms ease; } .ds-btn-primary:hover { background: #f27d00; transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 3px solid #FF8A00; outline-offset: 3px; }"
     },
     {
-      "name": "Outline CTA",
+      "name": "Secondary CTA",
       "kind": "button",
       "refersTo": "button-outline",
-      "description": "A quieter plan action that keeps the same direct label-and-arrow structure.",
+      "description": "A quieter plan action with a thin blue outline.",
       "html": "<button class=\"ds-btn-outline\" type=\"button\">Tenho interesse <span aria-hidden=\"true\">↗</span></button>",
-      "css": ".ds-btn-outline { display: inline-flex; min-height: 46px; width: 100%; align-items: center; justify-content: space-between; gap: 16px; border: 1px solid #9fb3cc; border-radius: 7px; padding: 0 19px; background: var(--paper); color: var(--blue-deep); font: 720 12px/1.2 var(--font-body); cursor: pointer; transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease; } .ds-btn-outline:hover { border-color: var(--blue); background: #edf3fb; } .ds-btn-outline:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; } .ds-btn-outline:active { transform: translateY(1px); }"
+      "css": ".ds-btn-outline { display: inline-flex; min-height: 43px; width: 100%; align-items: center; justify-content: space-between; border: 1px solid #94AAC3; border-radius: 5px; padding: 0 17px; background: transparent; color: #103F89; font: 700 11px/1.4 Inter, Arial, sans-serif; cursor: pointer; } .ds-btn-outline:hover, .ds-btn-outline:focus-visible { border-color: #165DCC; background: #EAF1FA; } .ds-btn-outline:focus-visible { outline: 3px solid #FF8A00; outline-offset: 3px; }"
     },
     {
       "name": "Text Field",
       "kind": "input",
       "refersTo": "text-field",
-      "description": "A labeled form field with a clear border and high-visibility keyboard focus.",
+      "description": "A compact labeled form field with visible keyboard focus.",
       "html": "<label class=\"ds-field\">E-mail<input type=\"email\" placeholder=\"voce@email.com\" /></label>",
-      "css": ".ds-field { display: grid; gap: 6px; color: #2d4763; font: 700 11px/1.4 var(--font-body); } .ds-field input { width: 100%; min-height: 45px; border: 1px solid #cbd6e3; border-radius: 4px; padding: 0 11px; background: var(--paper); color: var(--ink); font: 400 12px/1.4 var(--font-body); } .ds-field input::placeholder { color: #78899c; opacity: 1; } .ds-field input:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }"
+      "css": ".ds-field { display: grid; gap: 6px; color: #334C68; font: 650 11px/1.4 Inter, Arial, sans-serif; } .ds-field input { width: 100%; min-height: 43px; border: 1px solid #B9C8D9; border-radius: 2px; padding: 0 10px; background: #FFFFFF; color: #10233E; font: 400 12px/1.4 Inter, Arial, sans-serif; } .ds-field input:focus-visible { outline: 3px solid #FF8A00; outline-offset: 3px; }"
     },
     {
       "name": "Navigation",
       "kind": "nav",
-      "description": "A quiet text navigation with one separate, easy-to-find CTA.",
+      "description": "A quiet row of text links beside the brand and direct contact action.",
       "html": "<nav class=\"ds-nav\" aria-label=\"Navegação\"><a href=\"#como-funciona\">Como funciona</a><a href=\"#planos\">Planos</a><a href=\"#duvidas\">Dúvidas</a></nav>",
-      "css": ".ds-nav { display: flex; align-items: center; gap: 38px; } .ds-nav a { color: #314861; font: 650 13px/1.4 var(--font-body); text-decoration: none; transition: color 180ms ease; } .ds-nav a:hover { color: var(--blue); } .ds-nav a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; } @media (max-width: 760px) { .ds-nav { display: none; } }"
+      "css": ".ds-nav { display: flex; align-items: center; gap: 32px; } .ds-nav a { color: #314861; font: 600 13px/1.4 Inter, Arial, sans-serif; text-decoration: none; } .ds-nav a:hover, .ds-nav a:focus-visible { color: #165DCC; } .ds-nav a:focus-visible { outline: 3px solid #FF8A00; outline-offset: 3px; } @media (max-width: 760px) { .ds-nav { display: none; } }"
     },
     {
-      "name": "Simulation Badge",
-      "kind": "chip",
-      "refersTo": "simulation-chip",
-      "description": "A short badge that makes example schedule data unmistakable.",
-      "html": "<span class=\"ds-simulation-chip\">Simulação</span>",
-      "css": ".ds-simulation-chip { display: inline-block; border: 1px solid #e9b870; border-radius: 999px; padding: 4px 8px; background: #eaf1fa; color: var(--blue-deep); font: 700 10px/1.3 var(--font-body); }"
-    },
-    {
-      "name": "Plan Panel",
-      "kind": "card",
-      "description": "A pricing tier proposal. Its price remains visibly undecided until verified.",
-      "html": "<article class=\"ds-plan-panel\"><p class=\"ds-plan-panel__label\">Recomendado</p><h3>Pro</h3><p>Preço a definir</p><button class=\"ds-btn-primary\" type=\"button\">Tenho interesse</button></article>",
-      "css": ".ds-plan-panel { display: flex; min-height: 454px; flex-direction: column; border: 1px solid #cbd8e7; border-radius: 9px; padding: 25px; background: var(--paper); color: var(--ink); } .ds-plan-panel__label { align-self: flex-end; border-radius: 3px; padding: 4px 7px; background: var(--orange); color: #192a3d; font: 700 10px/1.3 var(--font-body); } .ds-plan-panel h3 { margin: 21px 0 8px; color: var(--blue-deep); font: 700 27px/1.1 var(--font-sora); letter-spacing: -.045em; } .ds-plan-panel p { color: var(--muted); font: 400 12px/1.6 var(--font-body); } .ds-plan-panel .ds-btn-primary { margin-top: auto; }"
-    },
-    {
-      "name": "Court Schedule Preview",
+      "name": "Court Schedule",
       "kind": "custom",
       "refersTo": "schedule-board",
-      "description": "The signature surface: a court-side schedule preview with named simulated states.",
-      "html": "<article class=\"ds-schedule-board\"><header><span>AGENDA DA QUADRA</span><span class=\"ds-simulation-chip\">Simulação</span></header><h3>Quadra 01</h3><button class=\"ds-schedule-slot ds-schedule-slot--open\" type=\"button\">10h <span>Horário livre</span></button><button class=\"ds-schedule-slot ds-schedule-slot--booked\" disabled type=\"button\">11h <span>Reserva — simulação</span></button><p>Selecionar um horário não cria reserva.</p></article>",
-      "css": ".ds-schedule-board { display: grid; gap: 10px; border: 1px solid #c6d5e7; border-radius: 15px; padding: 22px 24px 16px; background: var(--paper); color: var(--ink); box-shadow: 0 20px 54px -38px rgba(22, 65, 121, .48), 0 2px 8px rgba(22, 65, 121, .05); } .ds-schedule-board header { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e4ebf3; padding-bottom: 14px; color: var(--blue-deep); font: 750 10px/1.3 var(--font-body); letter-spacing: .11em; } .ds-schedule-board h3 { margin: 4px 0; font: 700 18px/1.3 var(--font-sora); } .ds-schedule-slot { display: flex; min-height: 42px; align-items: center; gap: 15px; border: 1px solid #dbe5f0; border-radius: 6px; padding: 0 11px; text-align: left; font: 620 11px/1.4 var(--font-body); } .ds-schedule-slot--open { background: #fff8ec; color: #67440e; cursor: pointer; } .ds-schedule-slot--open:hover, .ds-schedule-slot--open:focus-visible { border-color: var(--orange); background: #fff1d9; } .ds-schedule-slot--booked { background: #eaf1fa; color: #294d78; cursor: not-allowed; } .ds-schedule-board p { margin: 0; color: var(--muted); font: 400 10px/1.5 var(--font-body); }"
+      "description": "The signature view: an illustrative weekly court schedule with interactive days and open slots.",
+      "html": "<article class=\"ds-schedule\"><header>AGENDA DA QUADRA <span>Exemplo</span></header><h3>Society 01</h3><button class=\"ds-slot ds-slot-open\" type=\"button\">10h <span>Horário livre</span></button><button class=\"ds-slot ds-slot-booked\" disabled type=\"button\">11h <span>Reserva da quadra</span></button><p>Selecionar um horário não cria reserva.</p></article>",
+      "css": ".ds-schedule { display: grid; gap: 10px; border: 1px solid #C6D5E7; padding: 22px 23px 15px; background: #FFFFFF; color: #10233E; box-shadow: 0 18px 40px -34px rgba(16,63,137,.45); } .ds-schedule header { display: flex; justify-content: space-between; border-bottom: 1px solid #D3DEEA; padding-bottom: 12px; color: #103F89; font: 750 10px/1.4 Inter, Arial, sans-serif; } .ds-schedule h3 { margin: 4px 0; font: 700 18px/1.3 Sora, Arial, sans-serif; } .ds-slot { display: flex; min-height: 43px; align-items: center; gap: 15px; border: 0; border-bottom: 1px solid #D3DEEA; padding: 0 9px; text-align: left; font: 550 11px/1.4 Inter, Arial, sans-serif; } .ds-slot-open { background: #FFF8ED; color: #67440E; cursor: pointer; } .ds-slot-booked { background: #FFFFFF; color: #294D78; cursor: not-allowed; } .ds-schedule p { margin: 0; color: #50647E; font: 400 10px/1.5 Inter, Arial, sans-serif; }"
+    },
+    {
+      "name": "Plan Comparison Column",
+      "kind": "card",
+      "description": "One of three tier columns in a shared comparison field; Pro gets a pale blue surface.",
+      "html": "<article class=\"ds-plan ds-plan-featured\"><p>Plano em destaque</p><h3>Pro</h3><p>Para grupos que jogam toda semana</p><button class=\"ds-btn-primary\" type=\"button\">Tenho interesse</button></article>",
+      "css": ".ds-plan { display: flex; min-height: 346px; flex-direction: column; padding: 23px 25px; color: #10233E; } .ds-plan-featured { background: #E8F0F9; } .ds-plan p { color: #50647E; font: 400 12px/1.6 Inter, Arial, sans-serif; } .ds-plan h3 { margin: 17px 0 6px; color: #103F89; font: 700 25px/1.1 Sora, Arial, sans-serif; } .ds-plan .ds-btn-primary { margin-top: auto; }"
     }
   ],
   "narrative": {
-    "northStar": "The Court-Side Control Board",
-    "overview": "The interface takes its order from the court schedule: availability, attendance, payments, and team balance are clear states in one working view. The visual system pairs practical operational detail with the energy of amateur sport, using the Phase 1 brand guide as its fixed identity.\n\nThe schedule board leads this landing page, while blue bands carry the larger story and orange calls attention to actions and open slots. Illustrative bookings stay labeled as simulations; the system does not present the marketing surface as a live booking product.",
+    "northStar": "A semana da pelada",
+    "overview": "ArenaSync's visual language follows the organizer's week: the group message, the attendance list, the payment, and the court time. The landing page uses those familiar tasks as its structure. The interactive schedule is the main demonstration; the rest of the page stays direct and gives each part room to speak.\n\nThe brand remains rooted in ice white, sports blue, energetic orange, Sora, and Inter. Blue carries identity and narrative sections. Orange marks a useful action or an open time. Timetable entries and the ordered match flow carry the specific product story without dressing it as a finished service.",
     "keyCharacteristics": [
-      "Ice-white field, institutional blue, and a scarce orange action color.",
-      "Geometric Sora display type with legible Inter interface text.",
-      "Timetable rows, explicit status labels, and direct calls to action.",
-      "Clear treatment of proposed features and illustrative data."
+      "The weekly court schedule leads the first viewport.",
+      "Sections follow the organizer's path from invitation to game.",
+      "Pricing tiers share one comparison field instead of separate card shells.",
+      "Product status is stated once where it matters; sample schedule data stays labeled."
     ],
     "rules": [
-      { "name": "The Action Rarity Rule", "body": "Orange marks an action or an open slot; it does not become a second page background.", "section": "colors" },
-      { "name": "The Two-Face Rule", "body": "Use Sora for hierarchy and Inter for every task the visitor must scan, enter, or operate.", "section": "typography" },
-      { "name": "The One-Lift Rule", "body": "Elevation belongs to the schedule, contact form, and featured plan only; use borders and tonal surfaces elsewhere.", "section": "elevation" }
+      { "name": "The Action Rarity Rule", "body": "Orange marks an action or an open time; it does not become a general surface color.", "section": "colors" },
+      { "name": "The Two-Face Rule", "body": "Use Sora for hierarchy and Inter for reading, scanning, and controls.", "section": "typography" },
+      { "name": "The One-Lift Rule", "body": "Use elevation only for the signature schedule preview.", "section": "elevation" }
     ],
     "dos": [
-      "Do preserve the Phase 1 palette balance and Sora/Inter pairing.",
-      "Do make schedule states explicit in text as well as color.",
-      "Do keep primary actions connected to the relevant form or page section.",
-      "Do retain keyboard focus and reduced-motion support.",
-      "Do label example bookings and unverified product evidence."
+      "Do preserve the Phase 1 palette and Sora/Inter pairing.",
+      "Do use orange for actions and open schedule states.",
+      "Do keep the week-of-game sequence when explaining the planned flow.",
+      "Do keep keyboard focus, mobile layouts, and reduced-motion support.",
+      "Do state clearly when features and schedule entries are examples or planned."
     ],
     "donts": [
-      "Don't introduce unapproved colors or replace the light, blue, and orange brand system.",
-      "Don't style proposed ArenaSync capabilities as currently available product features.",
-      "Don't present sample availability as a real reservation or customer result.",
-      "Don't add gradients, glow, glass, or a separate typeface without an approved brand change."
+      "Don't present planned capabilities, prices, results, or customer evidence as confirmed.",
+      "Don't rebuild the page as a grid of repeated icon-and-copy cards.",
+      "Don't add gradients, glass effects, or decorative textures unrelated to a court or schedule."
     ]
   }
 }
