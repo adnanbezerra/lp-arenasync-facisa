@@ -121,7 +121,7 @@ export default function InstagramSimulation() {
               <span>Menos cobrança no grupo. Mais jogo na quadra. ⚽</span>
               <span>Confirmações, PIX e times em um só lugar.</span>
               <Link href={landingPage}>Landing Page oficial <span aria-hidden="true">↗</span></Link>
-              <small>Produto em desenvolvimento · demonstração acadêmica</small>
+              <small>Menos cobrança. Mais jogo.</small>
             </div>
           </div>
         </section>

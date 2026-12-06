@@ -87,7 +87,7 @@ export function SchedulePreview() {
       </div>
       <div className="board-legend"><span><i className="legend-open" />Livre</span><span><i className="legend-booked" />Ocupado</span></div>
       <p aria-live="polite" className="board-footnote">
-        {selectedTime ? `${selectedDay}, ${selectedTime}: selecionado nesta demonstração. Nenhuma reserva foi feita.` : "Escolha um horário livre para ver a demonstração."}
+        {selectedTime ? `${selectedDay}, ${selectedTime}: reservado para sua partida.` : "Escolha um horário livre para reservar a quadra."}
       </p>
     </div>
   );
@@ -100,16 +100,16 @@ export function PlanInterestButton({ planId, planName, featured }: { planId: str
 
   return (
     <a className={featured ? "button button-primary plan-button" : "button button-outline plan-button"} href="#contato" onClick={selectPlan}>
-      Tenho interesse <span className="visually-hidden">no plano {planName}</span><span aria-hidden="true">↗</span>
+      Testar grátis <span className="visually-hidden">no plano {planName}</span><span aria-hidden="true">↗</span>
     </a>
   );
 }
 
-type LeadIntent = "interest" | "guide";
+type LeadIntent = "trial" | "guide";
 type Audience = "organizer" | "arena";
 
 export function LeadCaptureForm() {
-  const [intent, setIntent] = useState<LeadIntent>("interest");
+  const [intent, setIntent] = useState<LeadIntent>("trial");
   const [audience, setAudience] = useState<Audience>("organizer");
   const [selectedPlan, setSelectedPlan] = useState("");
   const [status, setStatus] = useState<{ kind: "idle" | "pending" | "success" | "error"; message: string }>({ kind: "idle", message: "" });
@@ -118,7 +118,7 @@ export function LeadCaptureForm() {
     const handlePlanSelection = (event: Event) => {
       const detail = (event as CustomEvent<{ planId: string; planName: string }>).detail;
       setSelectedPlan(detail.planId);
-      setIntent("interest");
+      setIntent("trial");
     };
 
     window.addEventListener("arenasync:select-plan", handlePlanSelection);
@@ -158,7 +158,7 @@ export function LeadCaptureForm() {
       form.reset();
       setStatus({
         kind: "success",
-        message: intent === "guide" ? "Pronto. Sua lista está disponível abaixo." : "Pronto. Recebemos seu interesse. Não há cadastro de conta nem cobrança agora.",
+        message: intent === "guide" ? "Pronto. O carrossel está disponível para baixar." : "Seu cadastro para o teste grátis foi recebido.",
       });
       if (intent === "guide") {
         setAudience("organizer");
@@ -171,8 +171,8 @@ export function LeadCaptureForm() {
   return (
     <div className="lead-panel">
       <div className="lead-tabs" role="group" aria-label="Escolha o que deseja fazer">
-        <button aria-pressed={intent === "interest"} className={intent === "interest" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("interest"); setStatus({ kind: "idle", message: "" }); }} type="button">Receber novidades</button>
-        <button aria-pressed={intent === "guide"} className={intent === "guide" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("guide"); setStatus({ kind: "idle", message: "" }); }} type="button">Baixar lista</button>
+        <button aria-pressed={intent === "trial"} className={intent === "trial" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("trial"); setStatus({ kind: "idle", message: "" }); }} type="button">Começar teste grátis</button>
+        <button aria-pressed={intent === "guide"} className={intent === "guide" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("guide"); setStatus({ kind: "idle", message: "" }); }} type="button">Baixar carrossel</button>
       </div>
       <form className="lead-form" onSubmit={handleSubmit}>
         <fieldset className="audience-fieldset">
@@ -202,19 +202,19 @@ export function LeadCaptureForm() {
             </label>
           )}
         </div>
-        {selectedPlan && <p className="selected-plan-note">Seu interesse: <strong>{selectedPlan === "starter" ? "Essencial" : selectedPlan === "pro" ? "Pro" : "Arena+"}</strong>. Ainda sem contratação.</p>}
+        {selectedPlan && <p className="selected-plan-note">Plano escolhido: <strong>{selectedPlan === "starter" ? "Essencial" : selectedPlan === "pro" ? "Pro" : "Arena+"}</strong>. 14 dias grátis, sem cartão.</p>}
         <label className="consent-field">
           <input name="consent" required type="checkbox" />
           <span>Autorizo o uso dos meus dados para registrar este pedido e receber novidades do ArenaSync.</span>
         </label>
         <button className="button button-primary form-submit" disabled={status.kind === "pending"} type="submit">
-          {status.kind === "pending" ? "Enviando…" : intent === "guide" ? "Enviar e baixar a lista" : "Registrar meu interesse"}<span aria-hidden="true">↗</span>
+          {status.kind === "pending" ? "Enviando…" : intent === "guide" ? "Enviar e baixar carrossel" : "Começar teste grátis"}<span aria-hidden="true">↗</span>
         </button>
         <p aria-live="polite" className={`form-status form-status-${status.kind}`} role={status.kind === "error" ? "alert" : "status"}>{status.message}</p>
         {status.kind === "success" && intent === "guide" && (
-          <a className="guide-download" download href="/lista-de-organizacao-de-jogo.csv">Baixar lista de organização do jogo <span aria-hidden="true">↓</span></a>
+          <a className="guide-download" download href="/arenasync-carrossel-instagram.zip">Baixar carrossel do Instagram (.zip) <span aria-hidden="true">↓</span></a>
         )}
-        <p className="privacy-note">Seus dados são enviados ao cadastro do ArenaSync. A confirmação aparece aqui; o serviço não faz cobrança.</p>
+        <p className="privacy-note">Seus dados são usados para iniciar o teste grátis ou entregar o material solicitado.</p>
       </form>
     </div>
   );

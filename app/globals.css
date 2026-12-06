@@ -120,9 +120,24 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
 .play-step-payment .step-number { color: #995400; }
 
 .proof-section { background: var(--pale-blue); }
-.proof-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 76px; align-items: center; padding-block: var(--section-space); }
-.proof-heading h2 { max-width: 10ch; color: var(--blue-deep); font-size: clamp(30px, 3.6vw, 42px); }
-.proof-note { max-width: 59ch; margin: 0; color: #334c68; font-size: 14px; line-height: 1.75; }
+.proof-content { padding-block: var(--section-space); }
+.proof-heading { max-width: 680px; margin: 0 auto; text-align: center; }
+.proof-heading h2 { margin: 0; color: var(--blue-deep); font-size: clamp(30px, 3.6vw, 42px); line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
+.proof-heading > p:last-child { margin: 13px 0 0; color: #435a73; font-size: 14px; line-height: 1.7; }
+.proof-metrics { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 38px; border-block: 1px solid #b5c8df; padding-block: 21px; }
+.proof-metrics > div { display: grid; justify-items: center; gap: 4px; padding: 5px 14px; text-align: center; }
+.proof-metrics > div + div { border-left: 1px solid #b5c8df; }
+.proof-metrics strong { color: var(--blue-deep); font-family: var(--font-display); font-size: clamp(27px, 3vw, 38px); line-height: 1; letter-spacing: -.04em; }
+.proof-metrics span { color: #526981; font-size: 11px; }
+.proof-reviews { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; margin-top: 23px; }
+.review-card { display: flex; min-height: 206px; flex-direction: column; border: 1px solid #d3deea; background: white; padding: 19px 18px 16px; }
+.review-stars { color: #ef7900; font-size: 14px; letter-spacing: .11em; }
+.review-card > p { margin: 12px 0 18px; color: #273f59; font-size: 12px; line-height: 1.7; }
+.review-author { display: flex; align-items: center; gap: 9px; margin-top: auto; }
+.review-author > span { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: #165dcc; color: white; font-size: 10px; font-weight: 750; }
+.review-author > div { display: grid; gap: 3px; }
+.review-author strong { color: #163d6e; font-size: 11px; }
+.review-author small { color: #60748a; font-size: 10px; }
 
 .plans-section { padding-block: var(--section-space); }
 .plans-heading { align-items: end; margin-bottom: 40px; }
@@ -136,6 +151,10 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
 .plan-panel h3 { margin: 17px 0 6px; color: var(--blue-deep); font-size: 25px; line-height: 1.1; letter-spacing: -.03em; }
 .plan-audience { margin: 0 0 12px; color: #36516f; font-size: 11px; font-weight: 650; }
 .plan-description { max-width: 34ch; margin: 0; color: #586c83; font-size: 11px; line-height: 1.6; }
+.plan-price { display: flex; align-items: baseline; gap: 3px; margin: 19px 0 0; color: var(--blue-deep); }
+.plan-price > span { align-self: start; margin-top: 5px; font-size: 12px; font-weight: 650; }
+.plan-price strong { font-family: var(--font-display); font-size: 31px; letter-spacing: -.04em; }
+.plan-price small { color: #586c83; font-size: 10px; }
 .plan-panel ul { display: grid; gap: 9px; margin: 19px 0 22px; padding: 0; list-style: none; }
 .plan-panel li { color: #435a73; font-size: 11px; line-height: 1.5; }
 .plan-panel li::before { display: inline-block; width: 7px; height: 7px; margin: 0 9px 1px 0; background: var(--blue); content: ""; }
@@ -202,7 +221,7 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
   .section-wrap, .site-header { width: min(100% - 48px, 900px); }
   .hero-section { grid-template-columns: minmax(0, .9fr) minmax(390px, 1.1fr); column-gap: 32px; }
   h1 { font-size: clamp(42px, 5.3vw, 56px); }
-  .problem-grid, .proof-layout, .contact-layout { gap: 48px; }
+  .problem-grid, .contact-layout { gap: 48px; }
   .faq-section { gap: 54px; }
   .plan-panel { padding-right: 18px; }
   .plan-panel + .plan-panel { padding-left: 18px; }
@@ -242,8 +261,8 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
   .slot-label { font-size: 10px; }
   .hero-footer { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 19px; padding: 13px 0 16px; }
   .hero-footer span + span::before { margin-right: 7px; }
-  .problem-grid, .proof-layout, .contact-layout { grid-template-columns: 1fr; gap: 23px; padding-block: var(--section-space); }
-  .problem-heading h2, .section-heading-row h2, .proof-heading h2, .faq-heading h2, .contact-copy h2 { max-width: 14ch; font-size: clamp(32px, 8.6vw, 43px); }
+  .problem-grid, .contact-layout { grid-template-columns: 1fr; gap: 23px; padding-block: var(--section-space); }
+  .problem-heading h2, .section-heading-row h2, .faq-heading h2, .contact-copy h2 { max-width: 14ch; font-size: clamp(32px, 8.6vw, 43px); }
   .problem-copy p { font-size: 13px; }
   .solution-section { padding-block: var(--section-space); }
   .section-heading-row { display: block; }
@@ -254,7 +273,13 @@ h1 { max-width: 11ch; margin: 0 0 18px; color: var(--blue-deep); font-size: clam
   .step-number { margin-bottom: 12px; }
   .play-step h3 { max-width: none; }
   .play-step p { max-width: 52ch; }
-  .proof-note { font-size: 13px; }
+  .proof-heading h2 { font-size: clamp(30px, 8vw, 39px); }
+  .proof-heading > p:last-child { font-size: 13px; }
+  .proof-metrics { margin-top: 27px; }
+  .proof-metrics > div { padding-inline: 7px; }
+  .proof-metrics span { max-width: 15ch; font-size: 10px; line-height: 1.4; }
+  .proof-reviews { grid-template-columns: 1fr; gap: 10px; }
+  .review-card { min-height: 0; }
   .plans-section { padding-block: var(--section-space); }
   .plans-heading { margin-bottom: 27px; }
   .plan-lineup { grid-template-columns: 1fr; }

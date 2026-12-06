@@ -52,7 +52,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ message: "O plano selecionado não é válido." }, { status: 400 });
   }
 
-  if (intent !== "interest" && intent !== "guide") {
+  if (intent !== "trial" && intent !== "guide") {
     return NextResponse.json({ message: "Escolha uma opção para continuar." }, { status: 400 });
   }
 

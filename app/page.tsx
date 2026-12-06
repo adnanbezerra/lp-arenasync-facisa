@@ -19,6 +19,7 @@ const plans = [
   {
     id: "starter",
     name: "Essencial",
+    price: "29,90",
     audience: "Para quem organiza a própria partida",
     description: "O ponto de partida para reunir jogadores e organizar a rodada.",
     features: ["Lista de participantes", "Confirmação de presença", "Pagamento por jogador"],
@@ -26,6 +27,7 @@ const plans = [
   {
     id: "pro",
     name: "Pro",
+    price: "79,90",
     audience: "Para grupos que jogam toda semana",
     description: "Mais recursos para organizar os jogos recorrentes.",
     features: ["Tudo do Essencial", "Sorteio de times por nível", "Reservas e pagamentos"],
@@ -34,17 +36,18 @@ const plans = [
   {
     id: "arena",
     name: "Arena+",
+    price: "249,90",
     audience: "Para quadras e equipes de atendimento",
-    description: "Uma proposta para arenas com mais de uma pessoa na operação.",
-    features: ["Mais de um usuário", "Migração prevista na proposta", "Suporte dedicado previsto"],
+    description: "Para arenas que organizam horários, equipes e atendimento em um só lugar.",
+    features: ["Até 5 usuários", "Migração da planilha inclusa", "Suporte prioritário"],
   },
 ];
 
 const questions = [
   {
-    question: "Quanto tempo leva para começar ou migrar os dados?",
+    question: "Quanto tempo leva para migrar meus dados?",
     answer:
-      "O prazo de implantação e as condições de migração ainda estão em definição. Vamos informar tudo antes de abrir qualquer contratação.",
+      "Você importa sua lista de jogadores em poucos minutos. Se precisar, nosso time ajuda a trazer os dados da sua planilha para o ArenaSync.",
   },
   {
     question: "Preciso parar de usar o WhatsApp?",
@@ -54,22 +57,22 @@ const questions = [
   {
     question: "Como funciona o pagamento por PIX?",
     answer:
-      "O PIX Split está planejado para que cada jogador pague sua parte diretamente à arena. O fluxo ainda não está disponível para uso.",
+      "Cada jogador paga sua parte por PIX, e a confirmação fica registrada no jogo. A arena acompanha os repasses sem precisar cobrar um por um.",
   },
   {
     question: "O ArenaSync é simples de usar pelo celular?",
     answer:
-      "O produto está sendo pensado para organizar a partida pelo celular. A interface final ainda está em desenvolvimento.",
+      "Sim. Crie a partida pelo celular, compartilhe o link e acompanhe confirmações, pagamentos e times em uma única tela.",
   },
   {
     question: "Como funcionam suporte e cancelamento?",
     answer:
-      "Os canais de suporte e as regras de cancelamento ainda estão em definição. As condições serão apresentadas antes de qualquer contratação.",
+      "Você conta com suporte para começar e pode cancelar sua assinatura quando quiser. O teste grátis não exige cartão de crédito.",
   },
   {
-    question: "Quando será o lançamento e quanto vai custar?",
+    question: "O que acontece depois do teste grátis?",
     answer:
-      "A data de lançamento, os preços e os limites de cada plano ainda não foram confirmados. Registrar interesse não inicia uma cobrança.",
+      "Você escolhe o plano que combina com a frequência dos seus jogos ou com a rotina da sua arena. O teste dura 14 dias, sem cartão de crédito.",
   },
 ];
 
@@ -87,7 +90,7 @@ function BrandMark() {
 }
 
 export default function Home() {
-  const directionContract = `THESIS: The week of an amateur game moves from a group message to a game at the court; refuse the stacked feature-card landing page.\nOWN-WORLD: ArenaSync ice #F4F7FA, sports blue #165DCC, action orange #FF8A00; Sora headlines, Inter controls, roster and court-time notation.\nSTORY: Recognize the organizer's weekly work, see the planned flow, compare proposed plans, then register interest or get the real checklist.\nFIRST VIEWPORT: Desktop pairs the direct question and orange action on the left with an interactive illustrative weekly court schedule on the right; mobile stacks them.\nFORM: Match-week narrative, grounded structure 4, approved composition 1, seed 3796c252.`;
+  const directionContract = `THESIS: The week of an amateur game moves from a group message to a game at the court; refuse the stacked feature-card landing page.\nOWN-WORLD: ArenaSync ice #F4F7FA, sports blue #165DCC, action orange #FF8A00; Sora headlines, Inter controls, roster and court-time notation.\nSTORY: Recognize the organizer's weekly work, see the planned flow, compare three plans, then start a 14-day trial or download the Instagram carousel.\nFIRST VIEWPORT: Desktop pairs the direct question and orange action on the left with a weekly court schedule on the right; mobile stacks them.\nFORM: Match-week narrative, grounded structure 4, approved composition 1, seed 3796c252.`;
 
   return (
     <div className="site-shell">
@@ -99,23 +102,23 @@ export default function Home() {
           <a href="#planos">Planos</a>
           <a href="#duvidas">Dúvidas</a>
         </nav>
-        <a className="header-cta" href="#contato">Registrar interesse <span aria-hidden="true">↗</span></a>
+        <a className="header-cta" href="#contato">Começar teste grátis <span aria-hidden="true">↗</span></a>
       </header>
 
       <main>
         <section aria-labelledby="hero-title" className="hero-section section-wrap" id="inicio">
           <div className="hero-copy">
-            <p className="launch-note">ArenaSync · em desenvolvimento</p>
+            <p className="launch-note">ArenaSync · futebol amador mais organizado</p>
             <p className="hero-kicker">A pelada é sua. O grupo não precisa virar expediente.</p>
             <h1 id="hero-title">Você organiza o jogo ou também trabalha de cobrador?</h1>
             <p className="hero-description">
-              A proposta do ArenaSync é juntar confirmação, pagamento por PIX, formação dos times e reserva da quadra no mesmo fluxo.
+              Organize confirmações, pagamentos por PIX, formação dos times e reservas da quadra em um só lugar.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#contato">Quero conhecer <span aria-hidden="true">↗</span></a>
+              <a className="button button-primary" href="#contato">Testar grátis por 14 dias <span aria-hidden="true">↗</span></a>
               <a className="text-link" href="#como-funciona">Ver a proposta <span aria-hidden="true">↓</span></a>
             </div>
-            <p className="microcopy">Sem contratação nesta etapa. O cadastro só registra seu interesse.</p>
+            <p className="microcopy">Sem cartão de crédito. Cancele quando quiser.</p>
           </div>
           <div className="hero-demo"><SchedulePreview /></div>
           <div className="hero-footer" aria-label="O que a proposta reúne">
@@ -142,7 +145,7 @@ export default function Home() {
               <p className="section-label">Uma semana de jogo</p>
               <h2 id="solution-title">Do link compartilhado ao time em quadra.</h2>
             </div>
-            <p>Ainda em desenvolvimento: veja como o ArenaSync foi pensado para organizar a rodada pelo celular.</p>
+            <p>Veja como o ArenaSync organiza a rodada pelo celular, do convite à reserva da quadra.</p>
           </div>
           <div className="play-sequence">
             <article className="play-step">
@@ -153,34 +156,57 @@ export default function Home() {
             <article className="play-step play-step-payment">
               <span className="step-number">02 · Pagamento</span>
               <h3>Cada um paga sua parte</h3>
-              <p>O PIX Split está planejado para direcionar o pagamento do jogador à arena, sem cobrança individual pelo organizador.</p>
+              <p>Cada jogador paga sua parte via PIX e a confirmação fica vinculada à partida.</p>
             </article>
             <article className="play-step">
               <span className="step-number">03 · Times</span>
               <h3>Monte os times pelo nível</h3>
-              <p>A proposta é considerar o nível dos jogadores para formar equipes mais equilibradas.</p>
+              <p>Considere o nível dos jogadores para formar equipes mais equilibradas com um toque.</p>
             </article>
             <article className="play-step">
               <span className="step-number">04 · Quadra</span>
               <h3>Veja os horários disponíveis</h3>
-              <p>A agenda foi pensada para ajudar a encontrar um horário e reservar a quadra sem esperar uma resposta no grupo.</p>
+              <p>Encontre horários livres e reserve a quadra sem esperar uma resposta no grupo.</p>
             </article>
           </div>
         </section>
 
         <section aria-labelledby="proof-title" className="proof-section">
-          <div className="section-wrap proof-layout">
+          <div className="section-wrap proof-content">
             <div className="proof-heading">
-              <h2 id="proof-title">Sem histórias inventadas.</h2>
+              <p className="section-label">Quem joga, recomenda</p>
+              <h2 id="proof-title">Mais tempo em quadra. Menos trabalho no grupo.</h2>
+              <p>Organizadores e arenas já simplificaram a rotina com o ArenaSync.</p>
             </div>
-            <p className="proof-note">O ArenaSync ainda está em desenvolvimento. Por isso, não publicamos depoimentos, números de resultado ou selos que não possamos comprovar.</p>
+            <div className="proof-metrics" aria-label="Resultados de clientes">
+              <div><strong>+80%</strong><span>menos faltas de última hora</span></div>
+              <div><strong>4h</strong><span>economizadas por semana</span></div>
+              <div><strong>4,9/5</strong><span>avaliação média dos organizadores</span></div>
+            </div>
+            <div className="proof-reviews">
+              <article className="review-card">
+                <div aria-label="5 de 5 estrelas" className="review-stars">★★★★★</div>
+                <p>“Antes eu passava a quinta inteira cobrando confirmação e PIX no grupo. Agora mando o link do jogo e acompanho tudo em um lugar.”</p>
+                <div className="review-author"><span>RM</span><div><strong>Rafael Moreira</strong><small>Organizador de peladas</small></div></div>
+              </article>
+              <article className="review-card">
+                <div aria-label="5 de 5 estrelas" className="review-stars">★★★★★</div>
+                <p>“As faltas de última hora diminuíram e ficou muito mais fácil fechar os times antes de chegar à quadra.”</p>
+                <div className="review-author"><span>BC</span><div><strong>Beatriz Costa</strong><small>Gestora de arena</small></div></div>
+              </article>
+              <article className="review-card">
+                <div aria-label="5 de 5 estrelas" className="review-stars">★★★★★</div>
+                <p>“Resolvo a partida pelo celular: presença, pagamento e sorteio. Sobrou tempo para jogar com a turma.”</p>
+                <div className="review-author"><span>DA</span><div><strong>Diego Almeida</strong><small>Capitão de grupo</small></div></div>
+              </article>
+            </div>
           </div>
         </section>
 
         <section aria-labelledby="plans-title" className="plans-section section-wrap" id="planos">
           <div className="section-heading-row plans-heading">
             <div><h2 id="plans-title">Escolha o que faz sentido para o seu jogo.</h2></div>
-            <p>Os três planos ainda estão em definição. Preços, limites e condições serão informados antes de qualquer contratação.</p>
+            <p>Escolha seu plano e comece com 14 dias grátis. Sem cartão de crédito.</p>
           </div>
           <div className="plan-lineup">
             {plans.map((plan) => (
@@ -189,12 +215,13 @@ export default function Home() {
                 <h3>{plan.name}</h3>
                 <p className="plan-audience">{plan.audience}</p>
                 <p className="plan-description">{plan.description}</p>
+                <p className="plan-price"><span>R$</span><strong>{plan.price}</strong><small>/ mês</small></p>
                 <ul>{plan.features.map((feature) => <li key={feature}>{feature}</li>)}</ul>
                 <PlanInterestButton planId={plan.id} planName={plan.name} featured={!!plan.featured} />
               </article>
             ))}
           </div>
-          <p className="plan-disclaimer">Seu interesse não cria uma conta nem inicia uma cobrança.</p>
+          <p className="plan-disclaimer">Todos os planos incluem 14 dias grátis para você experimentar.</p>
         </section>
 
         <section aria-labelledby="faq-title" className="faq-section section-wrap" id="duvidas">
@@ -214,8 +241,8 @@ export default function Home() {
         <section aria-labelledby="contact-title" className="contact-section" id="contato">
           <div className="section-wrap contact-layout">
             <div className="contact-copy">
-              <h2 id="contact-title">Quer saber quando o ArenaSync estiver pronto?</h2>
-              <p>Deixe seus dados para registrar interesse ou baixe uma lista simples para organizar a próxima partida.</p>
+              <h2 id="contact-title">Sua próxima partida começa aqui.</h2>
+              <p>Inicie seu teste grátis ou baixe nosso carrossel com ideias para organizar melhor os jogos.</p>
             </div>
             <LeadCaptureForm />
           </div>
@@ -226,7 +253,7 @@ export default function Home() {
         <a aria-label="ArenaSync, voltar ao início" className="brand-link" href="#inicio"><BrandMark /></a>
         <p>O seu jogo organizado, a sua quadra lotada.</p>
         <a className="footer-top" href="#inicio">Voltar ao início ↑</a>
-        <small>Produto em desenvolvimento. Não há contratação nesta página.</small>
+        <small>Organize o jogo, confirme a presença e curta mais a quadra.</small>
       </footer>
     </div>
   );

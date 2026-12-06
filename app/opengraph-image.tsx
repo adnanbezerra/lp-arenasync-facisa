@@ -34,7 +34,7 @@ export default function Image() {
             Você organiza o jogo ou também trabalha de cobrador?
           </h1>
           <div style={{ display: "flex", width: 62, height: 7, marginTop: 27, background: "#FF8A00" }} />
-          <p style={{ margin: "22px 0 0", color: "#50647E", fontSize: 16 }}>Produto em desenvolvimento</p>
+          <p style={{ margin: "22px 0 0", color: "#50647E", fontSize: 16 }}>Organize seu jogo em um só lugar</p>
         </div>
 
         <div style={{ display: "flex", width: 488, flexDirection: "column", border: "1px solid #C6D5E7", padding: 24, background: "#FFFFFF" }}>
@@ -55,7 +55,7 @@ export default function Image() {
             <b>10h</b><span>Horário livre</span>
             <span style={{ display: "flex", width: 25, height: 25, alignItems: "center", justifyContent: "center", marginLeft: "auto", background: "#FF8A00", color: "#192A3D", fontWeight: 700 }}>+</span>
           </div>
-          <p style={{ margin: "15px 0 0", color: "#50647E", fontSize: 12 }}>Demonstração ilustrativa · nenhuma reserva foi feita</p>
+          <p style={{ margin: "15px 0 0", color: "#50647E", fontSize: 12 }}>Presença · PIX · times equilibrados</p>
         </div>
       </div>
     ),

@@ -2,7 +2,7 @@ import "server-only";
 
 import prisma from "@/lib/prisma";
 
-export type LeadIntent = "interest" | "guide";
+export type LeadIntent = "trial" | "guide";
 export type LeadAudience = "organizer" | "arena";
 
 export type NewLead = {
