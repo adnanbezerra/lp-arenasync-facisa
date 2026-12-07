@@ -202,7 +202,7 @@ export function LeadCaptureForm() {
             </label>
           )}
         </div>
-        {selectedPlan && <p className="selected-plan-note">Plano escolhido: <strong>{selectedPlan === "starter" ? "Essencial" : selectedPlan === "pro" ? "Pro" : "Arena+"}</strong>. 14 dias grátis, sem cartão.</p>}
+        {selectedPlan && <p className="selected-plan-note">Plano escolhido: <strong>{selectedPlan === "starter" ? "Essencial" : selectedPlan === "pro" ? "Pro" : "Arena+"}</strong>. 3 meses grátis, sem cartão.</p>}
         <label className="consent-field">
           <input name="consent" required type="checkbox" />
           <span>Autorizo o uso dos meus dados para registrar este pedido e receber novidades do ArenaSync.</span>

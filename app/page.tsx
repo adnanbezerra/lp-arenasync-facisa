@@ -72,7 +72,7 @@ const questions = [
   {
     question: "O que acontece depois do teste grátis?",
     answer:
-      "Você escolhe o plano que combina com a frequência dos seus jogos ou com a rotina da sua arena. O teste dura 14 dias, sem cartão de crédito.",
+      "Você escolhe o plano que combina com a frequência dos seus jogos ou com a rotina da sua arena. São 3 meses grátis, sem cartão de crédito.",
   },
 ];
 
@@ -90,7 +90,7 @@ function BrandMark() {
 }
 
 export default function Home() {
-  const directionContract = `THESIS: The week of an amateur game moves from a group message to a game at the court; refuse the stacked feature-card landing page.\nOWN-WORLD: ArenaSync ice #F4F7FA, sports blue #165DCC, action orange #FF8A00; Sora headlines, Inter controls, roster and court-time notation.\nSTORY: Recognize the organizer's weekly work, see the planned flow, compare three plans, then start a 14-day trial or download the Instagram carousel.\nFIRST VIEWPORT: Desktop pairs the direct question and orange action on the left with a weekly court schedule on the right; mobile stacks them.\nFORM: Match-week narrative, grounded structure 4, approved composition 1, seed 3796c252.`;
+  const directionContract = `THESIS: The week of an amateur game moves from a group message to a game at the court; refuse the stacked feature-card landing page.\nOWN-WORLD: ArenaSync ice #F4F7FA, sports blue #165DCC, action orange #FF8A00; Sora headlines, Inter controls, roster and court-time notation.\nSTORY: Recognize the organizer's weekly work, see the planned flow, compare three plans, then start a three-month free offer or download the Instagram carousel.\nFIRST VIEWPORT: Desktop pairs the direct question and orange action on the left with a weekly court schedule on the right; mobile stacks them.\nFORM: Match-week narrative, grounded structure 4, approved composition 1, seed 3796c252.`;
 
   return (
     <div className="site-shell">
@@ -115,7 +115,7 @@ export default function Home() {
               Organize confirmações, pagamentos por PIX, formação dos times e reservas da quadra em um só lugar.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#contato">Testar grátis por 14 dias <span aria-hidden="true">↗</span></a>
+              <a className="button button-primary" href="#contato">Testar grátis por 3 meses <span aria-hidden="true">↗</span></a>
               <a className="text-link" href="#como-funciona">Ver a proposta <span aria-hidden="true">↓</span></a>
             </div>
             <p className="microcopy">Sem cartão de crédito. Cancele quando quiser.</p>
@@ -206,7 +206,7 @@ export default function Home() {
         <section aria-labelledby="plans-title" className="plans-section section-wrap" id="planos">
           <div className="section-heading-row plans-heading">
             <div><h2 id="plans-title">Escolha o que faz sentido para o seu jogo.</h2></div>
-            <p>Escolha seu plano e comece com 14 dias grátis. Sem cartão de crédito.</p>
+            <p>Escolha seu plano e comece com 3 meses grátis. Sem cartão de crédito.</p>
           </div>
           <div className="plan-lineup">
             {plans.map((plan) => (
@@ -221,7 +221,7 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="plan-disclaimer">Todos os planos incluem 14 dias grátis para você experimentar.</p>
+          <p className="plan-disclaimer">Todos os planos incluem 3 meses grátis para você experimentar.</p>
         </section>
 
         <section aria-labelledby="faq-title" className="faq-section section-wrap" id="duvidas">
