@@ -20,5 +20,15 @@ export async function saveLead(lead: NewLead) {
     throw new Error("DATABASE_URL is not configured");
   }
 
+  if (lead.intent === "guide") {
+    const existingLead = await prisma.marketingLead.findFirst({
+      where: { email: { equals: lead.email, mode: "insensitive" } },
+      select: { id: true },
+    });
+
+    if (existingLead) return false;
+  }
+
   await prisma.marketingLead.create({ data: lead });
+  return true;
 }

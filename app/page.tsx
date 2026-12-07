@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { LeadCaptureForm, PlanInterestButton, SchedulePreview } from "./landing-interactions";
 
 export const metadata: Metadata = {
-  title: "ArenaSync — O seu jogo organizado, a sua quadra lotada",
+  title: "Guia gratuito: organize sua pelada sem perrengue | ArenaSync",
   description:
-    "Conheça a proposta do ArenaSync para organizar partidas, pagamentos e reservas de quadra em um só lugar.",
+    "Baixe o guia gratuito ArenaSync e organize sua pelada sem perrengue. Cadastre seu e-mail para liberar o PDF.",
   openGraph: {
-    title: "ArenaSync — O seu jogo organizado, a sua quadra lotada",
-    description: "Conheça a proposta do ArenaSync para organizar partidas, pagamentos e reservas de quadra.",
+    title: "Guia gratuito: organize sua pelada sem perrengue | ArenaSync",
+    description: "Cadastre seu e-mail e baixe o guia gratuito ArenaSync em PDF.",
     locale: "pt_BR",
     siteName: "ArenaSync",
     type: "website",
@@ -90,7 +90,7 @@ function BrandMark() {
 }
 
 export default function Home() {
-  const directionContract = `THESIS: The week of an amateur game moves from a group message to a game at the court; refuse the stacked feature-card landing page.\nOWN-WORLD: ArenaSync ice #F4F7FA, sports blue #165DCC, action orange #FF8A00; Sora headlines, Inter controls, roster and court-time notation.\nSTORY: Recognize the organizer's weekly work, see the planned flow, compare three plans, then start a three-month free offer or download the Instagram carousel.\nFIRST VIEWPORT: Desktop pairs the direct question and orange action on the left with a weekly court schedule on the right; mobile stacks them.\nFORM: Match-week narrative, grounded structure 4, approved composition 1, seed 3796c252.`;
+  const directionContract = `THESIS: The ArenaSync guide helps amateur organizers run a game without hassle; lead with the guide download.\nOWN-WORLD: ArenaSync ice #F4F7FA, sports blue #165DCC, action orange #FF8A00; Sora headlines, Inter controls, roster and court-time notation.\nSTORY: Introduce the free guide first, collect the organizer's email, then release the PDF; keep the ArenaSync product and plans available below.\nFIRST VIEWPORT: Desktop pairs the guide promise and orange download action on the left with a weekly court schedule on the right; mobile stacks them.\nFORM: Match-week narrative, grounded structure 4, approved composition 1, seed 3796c252.`;
 
   return (
     <div className="site-shell">
@@ -102,23 +102,23 @@ export default function Home() {
           <a href="#planos">Planos</a>
           <a href="#duvidas">Dúvidas</a>
         </nav>
-        <a className="header-cta" href="#contato">Começar teste grátis <span aria-hidden="true">↗</span></a>
+        <a className="header-cta" href="#contato">Baixar guia gratuito <span aria-hidden="true">↗</span></a>
       </header>
 
       <main>
         <section aria-labelledby="hero-title" className="hero-section section-wrap" id="inicio">
           <div className="hero-copy">
             <p className="launch-note">ArenaSync · futebol amador mais organizado</p>
-            <p className="hero-kicker">A pelada é sua. O grupo não precisa virar expediente.</p>
-            <h1 id="hero-title">Você organiza o jogo ou também trabalha de cobrador?</h1>
+            <p className="hero-kicker">Guia gratuito ArenaSync</p>
+            <h1 id="hero-title">Organize sua pelada sem perrengue.</h1>
             <p className="hero-description">
-              Organize confirmações, pagamentos por PIX, formação dos times e reservas da quadra em um só lugar.
+              Baixe o guia prático para organizar confirmações, pagamentos e times. Cadastre seu e-mail para liberar o PDF.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#contato">Testar grátis por 3 meses <span aria-hidden="true">↗</span></a>
-              <a className="text-link" href="#como-funciona">Ver a proposta <span aria-hidden="true">↓</span></a>
+              <a className="button button-primary" href="#contato">Baixar guia gratuito <span aria-hidden="true">↗</span></a>
+              <a className="text-link" href="#como-funciona">Conhecer o ArenaSync <span aria-hidden="true">↓</span></a>
             </div>
-            <p className="microcopy">Sem cartão de crédito. Cancele quando quiser.</p>
+            <p className="microcopy">PDF gratuito. Cadastro rápido por e-mail.</p>
           </div>
           <div className="hero-demo"><SchedulePreview /></div>
           <div className="hero-footer" aria-label="O que a proposta reúne">
@@ -241,8 +241,8 @@ export default function Home() {
         <section aria-labelledby="contact-title" className="contact-section" id="contato">
           <div className="section-wrap contact-layout">
             <div className="contact-copy">
-              <h2 id="contact-title">Sua próxima partida começa aqui.</h2>
-              <p>Inicie seu teste grátis ou baixe nosso carrossel com ideias para organizar melhor os jogos.</p>
+              <h2 id="contact-title">Organize sua pelada sem perrengue.</h2>
+              <p>Baixe nosso guia gratuito para organizar a próxima partida. Cadastre seu e-mail para liberar o PDF.</p>
             </div>
             <LeadCaptureForm />
           </div>

@@ -64,7 +64,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    await saveLead({
+    const created = await saveLead({
       name,
       email,
       phone,
@@ -73,6 +73,13 @@ export async function POST(request: Request) {
       selectedPlan,
       intent: intent as LeadIntent,
     });
+
+    if (!created) {
+      return NextResponse.json(
+        { message: "Este e-mail já está cadastrado. O guia fica disponível apenas para novos cadastros." },
+        { status: 409 },
+      );
+    }
   } catch (error) {
     if (error instanceof Error && error.message === "DATABASE_URL is not configured") {
       return NextResponse.json(

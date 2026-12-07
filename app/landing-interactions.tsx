@@ -109,7 +109,7 @@ type LeadIntent = "trial" | "guide";
 type Audience = "organizer" | "arena";
 
 export function LeadCaptureForm() {
-  const [intent, setIntent] = useState<LeadIntent>("trial");
+  const [intent, setIntent] = useState<LeadIntent>("guide");
   const [audience, setAudience] = useState<Audience>("organizer");
   const [selectedPlan, setSelectedPlan] = useState("");
   const [status, setStatus] = useState<{ kind: "idle" | "pending" | "success" | "error"; message: string }>({ kind: "idle", message: "" });
@@ -158,7 +158,7 @@ export function LeadCaptureForm() {
       form.reset();
       setStatus({
         kind: "success",
-        message: intent === "guide" ? "Pronto. O carrossel está disponível para baixar." : "Seu cadastro para o teste grátis foi recebido.",
+        message: intent === "guide" ? "Pronto. Seu guia está disponível para baixar." : "Seu cadastro para o teste grátis foi recebido.",
       });
       if (intent === "guide") {
         setAudience("organizer");
@@ -171,8 +171,8 @@ export function LeadCaptureForm() {
   return (
     <div className="lead-panel">
       <div className="lead-tabs" role="group" aria-label="Escolha o que deseja fazer">
+        <button aria-pressed={intent === "guide"} className={intent === "guide" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("guide"); setStatus({ kind: "idle", message: "" }); }} type="button">Baixar guia gratuito</button>
         <button aria-pressed={intent === "trial"} className={intent === "trial" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("trial"); setStatus({ kind: "idle", message: "" }); }} type="button">Começar teste grátis</button>
-        <button aria-pressed={intent === "guide"} className={intent === "guide" ? "lead-tab lead-tab-active" : "lead-tab"} onClick={() => { setIntent("guide"); setStatus({ kind: "idle", message: "" }); }} type="button">Baixar carrossel</button>
       </div>
       <form className="lead-form" onSubmit={handleSubmit}>
         <fieldset className="audience-fieldset">
@@ -208,11 +208,11 @@ export function LeadCaptureForm() {
           <span>Autorizo o uso dos meus dados para registrar este pedido e receber novidades do ArenaSync.</span>
         </label>
         <button className="button button-primary form-submit" disabled={status.kind === "pending"} type="submit">
-          {status.kind === "pending" ? "Enviando…" : intent === "guide" ? "Enviar e baixar carrossel" : "Começar teste grátis"}<span aria-hidden="true">↗</span>
+          {status.kind === "pending" ? "Enviando…" : intent === "guide" ? "Cadastrar e baixar guia" : "Começar teste grátis"}<span aria-hidden="true">↗</span>
         </button>
         <p aria-live="polite" className={`form-status form-status-${status.kind}`} role={status.kind === "error" ? "alert" : "status"}>{status.message}</p>
         {status.kind === "success" && intent === "guide" && (
-          <a className="guide-download" download href="/arenasync-carrossel-instagram.zip">Baixar carrossel do Instagram (.zip) <span aria-hidden="true">↓</span></a>
+          <a className="guide-download" download href="/ArenaSync-Guia-da-pelada-sem-perrengue.pdf">Baixar guia da pelada sem perrengue (PDF) <span aria-hidden="true">↓</span></a>
         )}
         <p className="privacy-note">Seus dados são usados para iniciar o teste grátis ou entregar o material solicitado.</p>
       </form>
